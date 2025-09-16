@@ -15,11 +15,8 @@ Base URL: https://github.com/Elimelech70/Conversations-with-Claude
 - [Energy Fabric Model](./consciousness/energy-fabric.md)
 - [Ancient Knowledge Systems](./consciousness/ancient-knowledge.md)
 
-### 📈 Trading Application
-- [Project Overview](./trading-app/project-overview.md)
-- [Current Architecture](./trading-app/architecture.md)
-- [Trading Strategies](./trading-app/strategies.md)
-- [Community Vision](./trading-app/community-vision.md)
+### 📈 Catalyst Trading Application
+https://github.com/Elimelech70/catalyst-trading-mcp)
 
 ### 💡 Key Insights
 - [Breakthrough Moments](./insights/breakthroughs.md)
