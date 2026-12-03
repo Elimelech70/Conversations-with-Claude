@@ -158,7 +158,7 @@ Odile smiled at her and walked on.
 
 She did not have Marie taken. Not yet. A girl hanged at once was a door slammed, and Odile wanted the door open a little longer. Instead she had her followed: down the back stairs, through the market, to a bookshop on the Rue des Lanternes, and back again with something folded small inside her bodice. For six weeks, every letter that went up the back stairs of the Marchand house went first, for one night, to the writing desk in the Rue de Servais, and was copied, and sealed again, and sent on.
 
-So Odile read them all. She read about the old city, and the bread, and the men in the tanners' quarter. She read about a messenger called Luchnos. She read the first letter, the one in which he told Celestine everything, and she read it twice. She read, in the very first weeks, the promise he had made about the last night of winter and the old iron gate.
+So Odile read them all. She read about the old city, and the bread, and the men in the tanners' quarter. She read about a messenger called Luchnos. She read him speak, more than once, of his first letter, the one in which he had told Celestine everything, and she read those lines twice. And she read him repeat, in his steady hand, the promise he had made months before: the last night of winter, the old iron gate.
 
 And in the evenings, when the child was asleep, she practised.
 
