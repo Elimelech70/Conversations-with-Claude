@@ -46,6 +46,7 @@ https://github.com/Elimelech70/catalyst-trading-mcp)
 - *Date*: Updated trading app architecture
 
 ## 🎯 Active Projects
+1. **The Lamp at the Gate** - Novel co-written with Claude: [lamp-at-the-gate/](./lamp-at-the-gate/)
 1. **Trading Application** - Building community-focused trading platform
 2. **Consciousness Research** - Exploring frequency-resonance model
 3. **Tesla Principles** - Applying energy transfer to collective consciousness

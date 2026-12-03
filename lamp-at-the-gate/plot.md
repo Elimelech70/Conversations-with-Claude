@@ -1,0 +1,158 @@
+# The Lamp at the Gate: Plot (revised 01/12/2026)
+
+A kingdom founded in light has gone hollow under the Patrons. A woman who is punished for her kindness, and a man the city has declared mad, find each other in an asylum. Their love becomes a lamp carried back into the dark.
+
+## Premise
+
+Celestine lives in the Painted City, a beautiful, lamplit Belle Époque capital that was once a kingdom of light. Its rituals are now rehearsed and empty, its hearts cold, and its kindness punished as bad breeding. Above the king sit the Patrons: supernatural powers who feed on the people's longing and plot to keep the kingdom dark.
+
+Tobias is a child of Noga, the light. He was held captive as a boy by the alienist, woken by the messenger Luchnos, and is now locked in an asylum as mad. Celestine meets him there through the charity her family forbids. The meeting wakes them both. Through a sacrifice, a hiding place and forty-two letters, their love grows. Meanwhile Odile and Lucien de Servais, the Patrons' chosen instruments, work to tear it apart.
+
+## The world
+
+### The fall
+
+- The kingdom was founded in light, and the darkness had no place.
+- The Patrons wooed the first king through his wife, and the kingdom fell into darkness, though never completely.
+- The present king is of the same line.
+
+### The king's warning
+
+- The king who formed the kingdom of light sent his soldiers. The Patrons were given places, but were warned to mend their ways or he would return and remove them.
+- There is no good left in the Patrons: they cannot turn. Humans can, which is why the gate was never locked.
+- As his return is delayed, the Patrons grow proud and plot to stop him returning at all.
+
+### Cycles
+
+- Kingdoms come to the light in cycles. Whenever one establishes itself in the light, the Patrons plot to bring it back to darkness.
+
+### The Painted City
+
+- It was once a kingdom of light, and is now hollow.
+- The lanterns give the only real glow. There are beggars where once there were none, intolerance, and rule by terror.
+- Kindness is punished as condescension: *"Show nobility. Do not condescend. How dare you shame your people."*
+
+### An occult world
+
+- It is pre-Enlightenment. People openly believe in the supernatural, but a personal encounter is still rare.
+- The elite keep secret who really holds the strings.
+- There are two councils: the Patron council above, and the king's council below. A veiled statue of a Patron sits in the seat of honour, above the king.
+- The Echelon, the human elite, rule quietly through puppets like Lucien.
+- Every human rank has a Patron over it: foot soldiers over the common people, higher ones over lieutenants, a great one over the king.
+- The Patrons' children are larger, stronger and feared. They are seldom seen and revered when they appear. Their wrath sets rivers of blood and dark power flowing, but it can be bound, and peace makes them flee.
+- Lesser Patrons can be sent away. The higher, more evil ones can be sent to the abyss ahead of time.
+
+### Names of the light
+
+- **Noga** (Hebrew נֹגַהּ, *nogah*, radiance) is the light and the kingdom of light. Its people are the children of Noga.
+- **Luchnos** (Greek λύχνος, *luchnos*, lamp) is the king's messenger. He carries the light without being its source.
+
+## Characters
+
+| Character | Role | What drives them |
+|---|---|---|
+| **Celestine** | The heroine | A longing for something real; stubborn kindness the city punishes |
+| **Tobias** | A child of Noga | Once a captive child; woken by Luchnos; learns to war in peace and authority |
+| **Odile** | Celestine's "friend"; elite by birth | A willing vessel and conduit of the Patrons; hunts Celestine; lures, never warm; longs to bear her Patron's child |
+| **Lucien de Servais** | Soldier turned hero of the people | Hunger for power; saved by a Patron in battle; knows they are real; believes he uses them; knowingly parents a Patron's son as a mark of favour |
+| **The king** | Ruler in name | Sits below the Patrons' statue; walks in occult power at a terrible cost |
+| **The alienist** | Echelon physician | 150 to 200 years old; held Tobias as a child; signs the light away as madness |
+| **Luchnos** | Messenger of the king of Noga | Walks with Tobias; teaches love, equity and non-partiality |
+| **The wise traveller** | Tobias's first teacher | Planted the truth, then had to leave |
+| **Gautier** | Bookseller, Rue des Lanternes | Hides Tobias and carries the letters; the alienist took his son |
+| **The asylum lady (Odile)** | Odile, posing as an inmate | Sent once Celestine is kept away; seduces Tobias to prove herself to her Patron |
+| **Armand de Corvel** (Lucien's friend) | From Odile's circle | Courts Celestine; betrothed to her for spring; cold, power-hungry, brutal to the poor |
+| **Lucien's Patron watcher** (unnamed) | Assigned Patron | Saved Lucien in battle; guides him |
+| **The Patrons** | Supernatural powers | Feed on longing; plot to keep the kingdom dark and shut the king out |
+
+## Themes
+
+- **True authority versus false.** False authority dominates and takes; true authority serves, builds and frees.
+- **Peace is not empty.** It is a sunrise that moves a heavy, tangible darkness.
+- **Power is judged by its fruit.** Lucien's miracles are real, but they lead into darkness.
+- **The cage is shame.** Goodness is made to look like bad breeding.
+- **Women as commodity in the dark; treasured in the light.** Among the men of the dark elite, chauvinism is brutal. The elite promise their daughters they are princesses, but parade them as vessels to produce posterity, less than a commodity. Odile learns there are no princesses there. The Patrons themselves honour the seed-bearers, which later turns the tables on Lucien. In Noga there is no partiality: Celestine is treasured not for rank or beauty, but for who she is.
+- **Grace after the fall.** Tobias falls, cries out in his shame and is forgiven. His shame becomes the ground he grows from, not the end of him.
+- **Victory is counted in lives.** Community moves the darkness further than one person can.
+- **Humans can turn.** The gate was never locked.
+- **Love as a lamp.** It is given to be carried to others.
+
+## Sequence
+
+### The darkness
+
+1. **The Patrons' council.** They mock the delayed king, choose Lucien and send a watcher to him.
+2. **Lucien's battle.** A shadowy figure saves him.
+3. **The hospital.** His first conversations with his Patron, and friends who doubt him.
+4. **Celestine, lost in the city.** She is worn down. Armand de Corvel, Lucien's friend, woos her, with Odile's help.
+
+### The turn
+
+5. **The House on the Rue des Sœurs (written, in two halves).** Celestine meets Tobias in the asylum. He breaks the bread and shares it. She sees the brushstrokes; he feels the room grow lighter.
+6. **The Three Visits (written, ends Tobias's half).** She visits three times, and the ward grows lighter. The porter tells the alienist, who threatens Madame Marchand. Celestine is locked in her room and struck by her mother. The alienist summons the Patrons to the asylum: night terrors, choking, straps. Tobias has seen authority but never been taught to use it, and he slowly breaks.
+7. **Odile's first major chapter.** Her Patron takes her to wife, as the sons of God took the daughters of men (Genesis 6:2). It is stated, never shown: a marriage in name, with no vow, covenant or tenderness, and she becomes a vessel. Once seeded, she is returned to Lucien, who has her only by her Patron's grant. He promises that if she serves him well, she will bear his seed and give birth to one of the Nephilim. Her mission: enter the asylum and seduce Tobias.
+8. **The Lady in Grey (written).** Odile enters the asylum as an inmate, feeds Tobias false news of Celestine's engagement, and seduces him on the longest night. She parades her conquest through the ward, then is given to her Patron and receives his seed. She returns in spring in silk, on the alienist's arm, pregnant, and tells Tobias the child is his. In shame, he takes the potion.
+9. **Where the Light Finds Him (written).** The orderlies dump Tobias in a ditch in the tanners' quarter. At the bottom, where he no longer wants to live, the ditch fills with light. Luchnos kneels in the water and says, "You're forgiven." He lifts him out and points him to the ember in his heart: Celestine. Tobias begins to walk.
+10. **Celestine fogged.** The alienist gives Madame Marchand the same potion for her daughter, because he sees that Celestine is a child of light despite her parents. Her dose is smaller than Tobias's, but the fog makes her more pliable, and her hope of seeing him begins to erode.
+11. **The courtship.** Armand de Corvel, Lucien's friend, courts her, and her parents arrange the marriage. Elite engagements last about two years, so Celestine endures her prison that long. He has Lucien's coldness and hunger for power, and the same contempt for the poor: he kicks them out of his way. His gentility is only for his own circle, and even that is false. He visits her, taunts her and tries to kiss her, but she keeps resisting. The threat of the marriage, in which she would no longer be permitted to resist her husband, begins to eat away at her. She begins to detest her prison.
+    - *(Claude)* Her disgust at him is the light still flickering, refusing to agree with the darkness.
+12. **Odile and Lucien.** Odile wears silk as the vestment of one chosen to bear a Patron's seed. As a mark of the Patrons' favour, Lucien is given her and the child to parent, fully aware the son is a Patron's. In their world that is the highest honour a man can receive.
+    - *(Claude)* Two lies, one child: in public the child is Lucien's honour; in private Odile tells Tobias it is his. The child also becomes the Patrons' eyes inside Lucien's house. Its birth shows plainly that it is not of human origin.
+13. **The street meeting (The Potion, needs revising).** Months later, Tobias, following the ember, finds Celestine in the street. The light and hope are rekindled, but he is too ashamed to think of her as more than a lady who helps him out of charity, kindness and love.
+
+### The letters and the separation
+
+14. **Luchnos visits Celestine.** In her locked room, through the fog, the same messenger comes to her: *"You will not marry Armand de Corvel. Tobias will find you, and you will both escape. Fear not. I am training him, and he will come for you."*
+    - *(Claude)* She now holds on to a promise, not just a memory, and it keeps her light flickering through the fog until spring.
+15. **The letters begin in shame and honesty.** They come by way of the place where Tobias and Celestine met, and a friend still inside the Marchand house gets them to her. Tobias tells her the whole story himself, and she learns all of it. Luchnos's reassurance and the letters give her the strength to endure. She resists Armand to the end: he is never permitted anything more, and never has any physical relations with her.
+    - *(Claude)* Because she hears it from him first, Odile's weapon loses its edge.
+16. **Odile senses it.** Hope builds in Celestine, and Odile sees the joy and peace coming back to her. She knows something is off, and eventually finds her way to the letters. She finds Marie, the servant carrying them, and has her hanged, then forges the letters herself. But the earlier letters already told Celestine when and how Tobias would come, and the forgeries' voice is plainly not his. Celestine plays along and bides her time. Odile has read the earlier letters too, and lays a trap at the gate with Lucien, whose honour is all but gone.
+17. **A long season of letters.** They meet only on the page. Tobias moves from shame to warrior: he walks with Luchnos, learns to war as a child of Noga, and begins to take his place and hold his ground. Her spring wedding is his deadline. **Celestine's test:** she overhears the alienist and Odile in a conversation staged for her ears. They say they have found Tobias and he cannot escape, hoping fear will send her running to save him, straight into their hands. To make it undeniable, they stage more: soldiers talk where she can hear, and from her window she watches them march out, with the alienist pointing the way to Tobias's death. It is almost the last straw, and she begins to pack to run to his aid. Then a glow fills the room, and she remembers Luchnos's words. Peace and confidence come over her: Tobias isn't alone, he is with his messenger. That is what stays her hand. She chooses to trust Tobias's promise over their lies and stays, and her faith becomes her own. *(To add to The Gate.)*
+18. **The Last Letter (written, needs adjusting).** Tobias writes his forty-second letter before he comes for her.
+19. **The rescue.** Only once he has come back into strength, and into the character of his king, does Tobias come for Celestine. He finds her, and they escape before the wedding. **(Written: The Gate.)** At the gate, Tobias discerns the Patrons riding Lucien's soldiers, binds them and sends them to the abyss. Stripped of their borrowed power, the soldiers flee to Lucien, who slaughters them, then receives a Patron's visit for his failure and is afraid for the first time. Their first true embrace is earned: only the man he has become could have come for her.
+
+### Tobias's growth
+
+- **The soul tie.** The longest night left a cord between Tobias and Odile (1 Corinthians 6:16). At first she uses it: she feels when he is weakest, reaches into his dreams and his shame, senses where he is, and drains him.
+- **The hidden pull.** He confessed the act in his first letter and was forgiven, but he hides that the tie still pulls. The secret strains his bond with Celestine and with Luchnos.
+- **Bearing all.** He confesses the pull to Luchnos and to Celestine (James 5:16), and the struggle eases. Celestine must choose to stand with him through it: faithfulness, not just forgiveness.
+- **Sinking and transfiguration.** Facing the seared alienist's darkness, Tobias looks at the storm instead of the king and sinks, like Peter (Matthew 14:30–31). Luchnos reaches out his hand, and Tobias sees his full glory. He is changed, radiant like a summer sunrise that warms to the bone (Exodus 34:29; 2 Corinthians 3:18), and he doesn't know his own face shines. The light burns the soul tie, and far away Odile feels it snap. Night against dawn: the alienist transformed by darkness, Tobias by light. Still to decide: the altar in book one, or book two.
+- **The mountain.** The darkness saps him, and he must withdraw to the mountain to be renewed (Luke 5:16). His radiance fades, as Moses's did, and must be renewed. The enemy learns this: they flood him with need to keep him from the mountain, time their strikes for when he is most sapped, watch the paths, and mock it as weakness. The community is the answer: others carry the light while he withdraws.
+
+### Written chapters to revise
+
+- **The House on the Rue des Sœurs (both halves):** remove the lady in grey. Odile isn't in the asylum yet.
+- **The Potion:** the potion-taking and release are now covered by *The Lady in Grey* and *Where the Light Finds Him*. Keep the street meeting, set it months later with both of them fogged, and rethink Gautier's room and her visits, since after the meeting they meet only in letters.
+
+### Still to place
+
+- The king's council and the lord's death ("You will meet him face to face").
+- Lucien's visitation, the offer of Odile, their first union, and his miracles.
+- Tobias's childhood, the traveller and his captivity (memories or conversation).
+- The fall of the first king (legend told in conversation).
+
+### Later (from the original plot; items marked as background are for later books)
+
+The big-picture world (the Patron hierarchy, the abyss, the king's return) is the foundation this first book stands on. Much of it stays in the background here.
+
+- Lucien offers Celestine a darker freedom. *(Background for later books.)*
+- The forged letter in Tobias's hand. Celestine tests it and chooses the truth, and her faith becomes her own.
+- They go back for others. **Odile's refused door:** after the birth, Odile mothers the child with Lucien. But Lucien cannot be satisfied, and when Odile walks into his chamber she finds another woman there: her own servant, chosen because her mistress couldn't satisfy him. The servant mocks her, and Odile strikes her and kills her. When Lucien comes in, Odile expects him to be horrified. He only looks at her and says, "Your mess. You clean it up." Their marriage is public and chosen by the Patrons, so she isn't cast off. But she sees that she is no longer pre-eminent: not the princess, the number one her parents raised her to believe she was, but just one of Lucien's many. That is what shakes her and brings her to desperation. The child stays in the castles, raised among the elite, because it will be significant in keeping the kingdom in darkness. Emptied, she sees for one breath that she was only ever a vessel. Celestine, the friend she betrayed, comes to her with bread, as she once came to the asylum. Odile's hand almost reaches for it; then she knocks it to the floor: "Don't pity me." Even refusing mercy, she has to wound, and she drives the blade into Celestine's kindness: "Remember, Tobias was mine first. I had him before you did." Celestine answers quietly, "I know. He told me himself." Odile's last weapon finds nothing to cut. The light is truly offered, and she chooses to shut the door. There is no redemption, but the refusal is her own. Afterwards Odile looks again at Tobias and Celestine, and jealousy and rage consume her. Celestine has what Odile was promised and never got: to be truly cherished. Her hunt is no longer only for the Patrons. It is personal, and she will try to destroy what they have. *(Background for later books:)* As the Patron's son grows, he knows his real father and has a more direct line to him, and a greater affinity with his mother. Lucien, who thought the child was his crown, is slowly relegated to the periphery, kept only for his rapport with the people. The Patrons honour the seed-bearers, so Odile's standing is restored. She punishes Lucien, takes her own lovers, and reduces him to a drunken puppet, paraded from time to time, until the son has his own rapport as a mighty man. There are other seed-bearers, with their own temple and their own evil, permeating the empire. **The seed-bearers' arc:** Odile becomes only a vessel, used at will by the Patrons to mother other children, and at last she realises she is a vessel. The Patrons want only their progeny. The seed-bearers are honoured to a degree and hold power, but they have no warmth, no husband, no loving relationship. Each bears her suffering alone, with no fellowship among them. The honour and the demeaning are the same thing seen from two sides, and it leaves them ever colder and less human. The darkness gives Odile everything it promised, and it is ash. **The plain child:** after her first child, Odile is taken back and set apart to be seeded again. In that window, before the Patron seeds her, the alienist, in a drunken fervour, takes her and has his way with her: he steals from a Patron's altar. When her Patron comes to seed her, he finds her already carrying a human child. His fury is at the trespass on his property. The terror that pours from him nearly draws the alienist's soul from his body, and he shakes like a leaf. The alienist's own Patron, of equal rank, steps in. They make peace: the child will be offered on an altar in the forest, a sacrifice to the animals. Odile has no say, but she is so far turned that she has no problem offering up her child. The alienist's pride, reaching for what belonged to a higher power, nearly destroyed him; he survives only because his Patron still finds him useful. He lies in a coma, haunted by nightmares, and wakes seared and hardened: his eyes completely black, his skin deathly pale, his hand trembling, with the appearance of death. Everyone now sees him as he is. Like the Patrons' sons, darkness flows from him so strongly that entering his presence is like walking into a moonless night with no lights. Only after this is Odile returned to Lucien. But despite everything, the child is a child of light. Luchnos leads Tobias and Celestine to the altar to rescue him. They name him **Shuvael** (from Hebrew שׁוּב, *shuv*, to turn back or return: the one who travels the complete opposite way). They raise him, and he grows up good, following after them, though the foulness of his history haunts him. He becomes a main character in later books, fighting against the evil.
+- The alienist and the king move to take Tobias out.
+- Lucien strikes at Tobias, and the cost is real. Lucien's final temptation of Celestine fails. *(Background for later books.)*
+- Tobias grows from binding foot soldiers to casting a great Patron into the abyss. *(Background for later books.)*
+- **The ending:** the lamp is lifted, and the first others walk through the gate. Tobias and Celestine begin to form a community, a preservation of the light. **The closing act:** Odile's son by her Patron grows unnaturally fast. Within a year or two he is a man, and he takes the place of the king. At his council, a lord mocks the statue: why would he let a Patron take his place? The son-king answers, "Why don't you ask him yourself?" The lord sees something, and terror strikes him dead. When the son-king learns that Tobias has taken the sacrificed child, he leads an army to kill Shuvael and Tobias. Luchnos stands against it, and for one moment the king's presence breaks through behind him, seen only by Tobias, Celestine and the son-king. The army falls. The son-king alone survives and returns, and he doesn't read it as a loss: "There was only one of us." The other seed-children are maturing. His loss ends this book; his defeat through pride begins the next. *(Tobias and Celestine flee, and Luchnos leads them to Shuvael's altar on the way. How the flight sits around the army's attack is still to settle.)* There is no final victory: the rebellion, in the sense of forming community and preserving the light, is only beginning. This is the lead into a second novel.
+
+## Open questions
+
+- How does the king of Noga relate to "the One"?
+- Can any of the Patrons' children turn? (Left open on purpose.)
+- **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. Tobias is released from the asylum just before Odile's first child is born. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.
+- Does the son-king's council scene ("Why don't you ask him yourself?") replace the earlier king's council and the lord's death, or do both happen?
+- How does the flight, with Shuvael rescued on the way, sit around the army's attack?
+- How does Celestine get out for the street meeting while locked in and fogged?
+- When is Odile's first child born relative to the street meeting?
+- Names: Lucien's Patron watcher (suggested: Morvane or Vashkar), Odile's Patron master, the son-king, and what commoners call the Patrons.
+- Does the wise traveller return?
+- What does Tobias pay when Lucien strikes him? (Later books.)
+- Celestine's surname: Marchand is now used in the chapters. Keep it?
