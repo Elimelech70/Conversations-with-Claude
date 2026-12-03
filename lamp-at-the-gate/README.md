@@ -14,14 +14,16 @@ Craig writes; Claude is literary partner. This folder is the master copy of the 
 
 | # | Chapter | Point of view | Status |
 |---|---|---|---|
-| 01 | [The House on the Rue des Sœurs](./chapters/01-rue-des-soeurs-celestine.md) | Celestine | Written; remove the lady in grey |
-| 02 | [The House on the Rue des Sœurs, with The Three Visits](./chapters/02-rue-des-soeurs-tobias.md) | Tobias | Written; remove the lady in grey |
-| 03 | [The Lady in Grey](./chapters/03-the-lady-in-grey.md) | Tobias, Odile | Written; rewrite the seeding in the plain, biblical register |
-| 04 | [Where the Light Finds Him](./chapters/04-where-the-light-finds-him.md) | Tobias | Written |
-| 05 | [The Potion](./chapters/05-the-potion.md) | Tobias | Needs revising: keep the street meeting, set months later |
-| 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Written; revise so the visit happens while Celestine is captive and Odile tracks down Marie |
-| 07 | [The Last Letter](./chapters/07-the-last-letter.md) | Tobias | Written first; needs adjusting to the new plot |
-| 08 | [The Gate](./chapters/08-the-gate.md) | Celestine, Tobias, Lucien | Written; add Celestine's test |
+| 01 | [The House on the Rue des Sœurs](./chapters/01-rue-des-soeurs-celestine.md) | Celestine | Revised 03/12 to the plot |
+| 02 | [The House on the Rue des Sœurs, with The Three Visits](./chapters/02-rue-des-soeurs-tobias.md) | Tobias | Revised 03/12: Bastien hanged; Celestine locks her own door |
+| 03 | [The Lady in Grey](./chapters/03-the-lady-in-grey.md) | Tobias, Odile | Revised 03/12: seeding in the biblical register |
+| 04 | [Where the Light Finds Him](./chapters/04-where-the-light-finds-him.md) | Tobias | Complies |
+| 05 | [The Potion](./chapters/05-the-potion.md) | Celestine, Tobias | Rewritten 03/12: Celestine fogged; the street meeting; the first letter |
+| 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Revised 03/12: visit while Celestine is captive; Marie; the forgeries |
+| 07 | [The Last Letter](./chapters/07-the-last-letter.md) | Tobias | Revised 03/12 to the plot |
+| 08 | [The Gate](./chapters/08-the-gate.md) | Celestine, Tobias, Lucien | Revised 03/12: second visitation; Celestine's test |
+
+Not yet written: Patrons' council, Lucien's battle and hospital, Celestine lost in the city, Odile taken to wife, the courtship (Armand), Odile and Lucien, Luchnos visits Celestine.
 
 ## Working rules
 

@@ -128,10 +128,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 ### Written chapters to revise
 
-- **The Three Visits (end of Rue des Sœurs, Tobias):** the asylum guard who lets her in, and his execution, replace the porter who reports her. Add her choosing captivity so no one else dies.
-
-- **The House on the Rue des Sœurs (both halves):** remove the lady in grey. Odile isn't in the asylum yet.
-- **The Potion:** the potion-taking and release are now covered by *The Lady in Grey* and *Where the Light Finds Him*. Keep the street meeting, set it months later with both of them fogged, and rethink Gautier's room and her visits, since after the meeting they meet only in letters.
+- All eight written chapters were revised to this plot on 03/12/2026. Craig is reworking them as he reads.
 
 ### Still to place
 
@@ -159,7 +156,7 @@ The big-picture world (the Patron hierarchy, the abyss, the king's return) is th
 - **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. Tobias is released from the asylum just before Odile's first child is born. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.
 - Does the son-king's council scene ("Why don't you ask him yourself?") replace the earlier king's council and the lord's death, or do both happen?
 - How does the flight, with Shuvael rescued on the way, sit around the army's attack?
-- How does Celestine get out for the street meeting while locked in and fogged?
+- How does Celestine get out for the street meeting while locked in and fogged? *(Drafted in The Potion: she waits in her mother's carriage outside the dressmaker's, with a maid, and gives rolls to beggars. Not yet decided.)*
 - When is Odile's first child born relative to the street meeting?
 - Names: Lucien's Patron watcher (suggested: Morvane or Vashkar), Odile's Patron master, the son-king, and what commoners call the Patrons.
 - Does the wise traveller return?

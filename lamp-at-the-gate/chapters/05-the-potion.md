@@ -1,133 +1,117 @@
 # The Potion
 
-*Tobias*
+*Celestine*
 
-The alienist came on a Thursday, as he always did, an hour after the evening lamps were lit.
+The alienist came to the Marchand house on a Thursday, an hour after the evening lamps were lit.
 
 He was a tidy man. That was what people noticed first: the pressed grey coat, the clean hands, the silver hair combed straight back. He looked perhaps sixty, a kindly physician with a gentle voice, the sort of man a frightened family would be grateful to. Only if you looked at his eyes for too long did you see that they were much older than his face. They were quiet and deep and empty, like a well that had been dry for two hundred years.
 
-He drew a chair up to the bed and set a small brown bottle on the blanket between them.
+Celestine was not allowed downstairs when he called. She heard him through the floor: the soft, dry murmur, and her mother's voice going high and grateful.
 
-"You're looking better, Tobias," he said. "Much better. The staff tell me you've been sleeping."
+Afterwards her mother came up with a cup of warm milk on a tray. She had never once in Celestine's life brought her anything on a tray.
 
-Tobias said nothing.
+"For your nerves," she said. "The doctor says you've been overwrought. A spoonful every night, and you'll sleep."
 
-"You know what this is." The alienist turned the bottle so the lamplight caught it. "One spoonful, morning and evening. That's all I've ever asked. Take it, and I'll sign your release myself. You could walk out of that gate tomorrow."
+Celestine looked at the milk, and at her mother's face, and knew. She had seen men in the east ward with that look in their eyes, the soft, far-away look of a lamp turned low.
 
-Tobias had looked at that bottle a hundred times. He knew what was in it, not the herbs or the powders, but what came with them. He remembered being a boy, and a spoonful in a glass of milk, and the way the world went soft and far away afterwards. He remembered the light inside him dimming like a lamp turned low, until he could barely remember that it had ever burned. It had taken him years to wake from that sleep. He had sworn he would never go back.
+She drank it. The door was locked, and the maid was on the stair, and Bastien had hung on the gatehouse arch for three days. There was nothing left to refuse with.
 
-"You refuse," said the alienist pleasantly. "You always refuse. And so you stay. Months, Tobias. Years, if need be. I'm a patient man." He smiled, and it didn't reach the well of his eyes. "Patience is the only thing I've ever had in abundance."
+The fog came gently. That was the cruelty of it. It didn't hurt. It simply took the edges off things, one by one: the ache when she thought of the east ward, the anger when Armand de Corvel kissed her hand, the stubborn little voice that had always asked *why*. The days ran together. She sat where she was put, and smiled when she was spoken to, and her mother told the ladies at the salons how much calmer dear Celestine had become.
 
-He began to rise.
-
-"Wait," said Tobias.
-
-The alienist paused.
-
-Tobias was thinking of her. She had come three times now. The second time she brought apples, and the third time a book with half its pages missing, which made them both laugh. On that last visit, while the woman on the bench pretended to sleep, she had leaned close and pressed a folded slip of paper into his hand. *Gautier's, the bookseller, Rue des Lanternes,* it said. *He keeps letters for me. He doesn't ask questions.*
-
-Then her mother had found out. Celestine hadn't come back. A week had passed, then two. The woman on the bench had been very kind about it.
-
-He could write. He could fill a hundred letters and slip them out through the laundress. But she was out there alone, in a city that was slowly teaching her to be ashamed of her own heart, and he was in here.
-
-"I'll take it," he said.
-
-For the first time in all the years Tobias had known him, the alienist looked surprised. Then something moved behind his eyes, deep down in the dry well, and it was hunger.
-
-"Well," he said softly. "Well, well."
-
-He measured the spoonful himself.
-
-Tobias held it for a moment. He thought of the messenger, of the day the door opened and the darkness fell on its face. He thought of a voice saying, *The light does not depend on how well you can see it.*
-
-He drank.
-
-The fog came quickly. By morning the world had gone soft around the edges, the way it had when he was a boy. Sounds came from far away. His thoughts moved slowly, like men wading through deep water. When the porter unlocked the gate and handed him his coat, he stood on the step for a long time without knowing why he had come out.
-
-Then his hand found the folded paper in his pocket.
-
-*Gautier's. Rue des Lanternes.*
-
-He didn't remember the name of the street. He didn't remember which way the city lay. But when he closed his eyes, something was still there, faint and stubborn, like an ember under ash. It wasn't a thought, because thoughts kept slipping away from him. It was more like a direction. Warmth on one side of his face, the way you can feel the sun through closed eyelids.
-
-He began to walk towards it.
-
-He walked all day. He got lost again and again. Twice he sat down on a step and couldn't remember standing up. Once a man in a top hat watched him from a doorway for a long time, and Tobias felt the cold of it on his skin without knowing why. The fog kept whispering that there was no point. Lie down. Sleep. She has forgotten you. You've given away everything, and for nothing.
-
-Each time, he closed his eyes and found the ember. It was still there. It hadn't grown, but it hadn't gone out either, and he understood, slowly, the way you understand things in a fog, that this was faith. Not seeing the way. Trusting the light that was there, even when he couldn't.
-
-The lamps were coming on when he turned into a narrow street he didn't know.
-
-At the far end, under the last lamp before the old iron gate, there was a small crowd. Ragged people, mostly. Beggars, a woman with a child on her hip, an old man with no shoes. In the middle of them stood a young woman in a dark shawl with a basket on her arm, handing out bread.
-
-She was doing it badly. She kept apologising. Every so often she glanced over her shoulder at the lit windows above, as if afraid someone would look down and see. But she kept doing it.
-
-Tobias stopped.
-
-The fog didn't lift. It was still thick in his head and heavy in his limbs. But somewhere inside it, the ember he had been following all day suddenly flared, and he knew. He didn't know her name in that moment. He couldn't have said where he had seen her. But his heart knew her at once, the way it had known her the first time, and the knowing was warmer than any lamp in that city.
-
-He took a step, and then another.
-
-She turned, perhaps because the old man was looking past her, perhaps for no reason at all.
-
-The basket slipped in her hands. A loaf fell, and the child caught it, delighted.
-
-For a moment neither of them moved. Then she was in front of him, and her hands were on his face, cold from the evening air, and she was saying something he couldn't hear properly through the fog. She was looking at his eyes, and he saw her understand. She saw the dullness there, the far-away look of the potion, and her face filled with sorrow and anger and something fiercer than either.
-
-"What did they give you?" she whispered. "What did they do?"
-
-"I took it," he said. His tongue was slow. "It was the only way out."
-
-"To come *here*?"
-
-"To come to you."
-
-She stared at him. Then she did something no lady of her station was ever meant to do in a public street, under the lit windows of her neighbours. She put her arms around a ragged man from the madhouse and held him, and didn't care who saw.
-
-And Tobias, standing in the fog with his face against her shoulder, felt the light come closer. It wasn't the faint ember he had followed all day. It was hers. Warm and real and burning right beside him, so that for the first time since he swallowed that spoonful, he could almost see clearly.
-
-The fog would pass. It might take days, or weeks. He would have to fight his way back through it, step by step, to the place where he had walked in the light before. But he would not be fighting alone.
-
-Behind them, the lamps of the street glowed, golden and perfect.
-
-Neither of them looked up.
+Only at night, sometimes, at the bottom of the fog, she would feel something warm and faint, like a coal someone had forgotten to rake out. She could never remember, in the morning, what it had been.
 
 ---
 
-She knew a place.
+*Tobias*
 
-Gautier's shop on the Rue des Lanternes was narrow and crooked and smelled of dust and old glue. Above it, up a stair so steep it was almost a ladder, was a room with a slanted ceiling, a narrow bed, a washstand and a window that looked out over the rooftops instead of the street. Old Gautier asked no questions. He looked at Tobias's eyes, then at Celestine's face, and went to fetch blankets.
+The bookseller had found him on the third morning, asleep on the step of a shop on the Rue des Lanternes, with mud to his knees and his hand pressed flat against his chest as if he were keeping something in.
 
-"He had a son," Celestine said quietly, when the old man had gone back down. "The alienist signed for him too. He never came home."
+Old Gautier hadn't asked questions. He had looked at Tobias's eyes, and seen the potion in them, and gone to fetch blankets. Later, much later, he told Tobias why.
 
-Tobias slept for two days. When he woke, the fog was thinner. On the third day he found paper and ink on the washstand, and a note in her hand: *For when you can see the page.*
+"I had a son," he said. "The alienist signed for him too. He never came home."
 
-He wrote his first letter that afternoon. It was short and crooked, and half the words wandered off the lines. He left it under the loose board by the counter, where Gautier told him to, and the next morning there was an answer in its place.
+So Tobias lived in the room above the shop, up a stair so steep it was almost a ladder, under a slanted ceiling, with a window that looked out over the rooftops instead of the street. He swept the shop. He carried boxes. He sat with the old books in the evenings and tried to read them, and most nights the lines slid off the page like water.
 
-That was how it began.
+The fog was slow to lift. Luchnos had told him it would be. Some mornings he woke clear-headed and thought he was free of it; by noon it had rolled back in, thick and grey, whispering. *You've lost everything. She's to be married. She'd look at you and know what you are.*
 
-She came when she could. At first it was every few days, with bread, or soup in a covered jar, or a book. They would sit by the slanted window and talk until the light went. Little by little, as the fog lifted, he told her about the traveller who taught him as a boy, and the man who took him after. Then he told her about the messenger who had walked into a dark room, and how the darkness had fallen on its face. She listened as no one had ever listened to him, and he watched her begin to believe.
+When it whispered, he closed his eyes and found the ember. It was still there. It never grew much, but it never went out, and every day he walked where it led him. He didn't understand that it was leading him. He only knew that some streets felt warmer than others, and he went down the warm ones.
 
-But her mother was no fool.
+It took him through the winter. Spring came, and the city's lamps glowed as perfectly as ever, and he heard in the market that the Comte de Servais had a son, and that the whole of the upper echelon had gone to see the lady Odile in her silks. He went back to the room over the shop and sat on the bed with his face in his hands for a long time.
 
-It started with questions. Where had she been all afternoon? Why was her basket always empty? Then there were rules. A maid went with her on her errands. Then the errands stopped. One Sunday her father spoke to her at length about her duty to the family name, and about a certain young officer, a friend of the Comte de Servais, who had asked after her twice.
+Then he found the ember again, and got up.
 
-The visits grew rarer: once a week, then once a fortnight. Then, for a whole month, not at all.
+---
 
-But the letters always got through.
+It was a wet morning in early summer when the ember led him to the dressmaker's.
 
-Gautier carried them in the spines of books she ordered and never read. A laundress carried them folded into a petticoat hem. Once one went inside a loaf of bread, which made her laugh aloud at the breakfast table, so her mother looked at her sharply. Every letter he wrote was steadier than the one before. Every letter she wrote back was braver. Thirty letters. Thirty-five. Forty.
+He didn't know that was where he was going. He only knew that he had turned off the Rue des Lanternes into a street of fine shops, where men like him didn't walk, and that the warmth in his chest had grown so strong it was almost painful. There was a carriage at the kerb with a crest on the door. Two footmen stood by it in the drizzle. A handful of beggars had gathered at a careful distance, the way beggars do near carriages, in case.
 
-The light was growing, and the city could not see it.
+A young woman was sitting inside the carriage, alone except for a maid. The door stood open while the footmen waited. She was dressed in pale blue, very fine, and she sat very straight, and she looked at nothing.
 
-Someone could.
+Tobias stopped.
 
-In a drawing room on the Rue de Servais, with the curtains drawn against the afternoon, Odile sat at a writing desk with a letter open in front of her. It was in his hand. She had steamed the seal open over a kettle, and she would close it again so neatly that no one would ever know.
+The fog didn't lift. It was still thick in his head and heavy in his limbs. But somewhere inside it, the ember he had followed for months suddenly flared, and he knew. He didn't know her name in that moment. He couldn't have said where he had seen her. But his heart knew her at once, the way it had known her the first time.
 
-She read it slowly, once and then again. Her face showed nothing. Not jealousy or anger, not even interest. She read it the way a hunter reads tracks in the snow.
+Then he saw her eyes, and the name came, and something in him went cold.
 
-*The gate was never locked,* he had written. *You only have to choose it.*
+She had the look. The far-away look. The lamp turned low.
 
-Odile took a clean sheet of paper and a pen, and began, very carefully, to copy the shape of his letters.
+They had given it to her too.
 
-Behind her, in the shadowed corner of the room where the lamplight did not quite reach, something stood and watched her work. And it was pleased.
+A beggar woman with a child on her hip had come close to the carriage step, her hand out. The maid leaned across to shut the door. But the girl in blue moved first, slowly, the way people move under the potion. She reached into the little basket on the seat beside her, where there were sweet rolls for the drive home, and she held one out.
+
+The maid hissed something. The girl didn't seem to hear. She gave the beggar woman the roll, and then another to the child, and then, as if she couldn't help herself, she looked up past them both.
+
+She looked straight at Tobias.
+
+For a moment neither of them moved.
+
+He saw the fog in her eyes stir, like water when something rises from the deep. Her lips parted. Her hand, still holding out a roll to no one, began to shake.
+
+"You," she said. It was hardly more than a breath.
+
+He couldn't go to her. He was a ragged man in the street, from the madhouse, and she was a lord's daughter in a crested carriage, betrothed to a friend of the Comte. Worse than that, far worse, he was the man who had not waited for her. Odile's laugh came up out of the fog, and the swell of silk, and the ward's eyes. He couldn't even meet her gaze. He looked down at the wet cobbles and felt his face burn.
+
+*She's being kind,* he told himself. *That's all it ever was. She's kind to beggars. You're one more.*
+
+But she was holding out the roll to him.
+
+He came to the carriage step because he couldn't not. He took the bread, and his fingers touched hers, and they were cold. She didn't let go of it at once.
+
+"Where?" she whispered. The maid was calling for the footmen. "Where are you?"
+
+"The bookseller's," he said, low. "Gautier. Rue des Lanternes."
+
+Then the footmen were there, and a hand in his collar pulled him back, and someone cursed him for a thief. The maid slammed the carriage door. Through the wet glass he saw Celestine's face turned towards him, white and fogged and *awake*, as the carriage pulled away into the rain.
+
+He stood in the street with the roll in his hand until the beggar child tugged his coat and asked if he was going to eat it.
+
+He gave it to her.
+
+Then he walked back to the Rue des Lanternes, slowly, and the ember in his chest was burning so brightly that for the first time since the ditch he could almost see clearly.
+
+---
+
+He did not expect to hear from her. He told himself that all evening. She was locked away; she was fogged; she was to be married. A lady's kindness on a wet morning was not a promise.
+
+But that night, by the stub of a candle, he took out paper and ink.
+
+It took him until dawn. Half the words wandered off the lines. He wrote about the east ward after she stopped coming, and the night-things, and the straps. He wrote about the lady in grey, and the longest night, and what he had done. He didn't make it smaller than it was. He wrote about the swell of silk in the spring, and the brown bottle, and the ditch. He wrote about the light that had come into the black water and the voice that had said, *You're forgiven.*
+
+*I don't ask anything of you,* he wrote at the end. *I only wanted you to know the truth from me, and not from anyone else. You were kind to me when no one was. I won't forget it.*
+
+He didn't sign it with his name. He couldn't make his hand do it. He wrote only *T.*
+
+In the morning he gave it to Gautier, who held it a moment and looked at him with his tired old eyes.
+
+"There's a girl in the Marchand kitchen," the old man said. "Marie. She buys her mistress's candles two doors down, and she has a good heart. I'll see what can be done."
+
+Three days later, there was something under the loose board by the counter, folded small.
+
+The hand was unsteady, as if the writer could barely hold the pen. There were only a few lines.
+
+*I know what they gave you. They give it to me too. I am still here, under it. I will try to stay here.*
+
+*Write again.*
+
+*C.*

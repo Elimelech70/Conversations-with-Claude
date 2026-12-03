@@ -136,7 +136,7 @@ It swung open without a sound. It had never been locked.
 
 Then Celestine stepped through it into his arms, and he held her.
 
-It wasn't like the street a year ago, when she had held a broken man out of pity. This time he was standing. This time he could carry her as much as she carried him. They stood in the lamplight on the other side of the gate, holding each other as if the whole world had stopped, and for a long moment neither of them said anything at all.
+It wasn't like the wet street a year ago, when he couldn't even meet her eyes. This time he was standing. This time he could carry her as much as she carried him. They stood in the lamplight on the other side of the gate, holding each other as if the whole world had stopped, and for a long moment neither of them said anything at all.
 
 Above them, in the window of the house across the street, a curtain twitched, and Odile watched with a face like stone.
 
