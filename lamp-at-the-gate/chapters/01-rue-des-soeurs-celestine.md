@@ -8,17 +8,21 @@ The bread was still warm when she reached the gate, and she hated that she notic
 
 Her mother's voice followed her everywhere now, like a governess who never slept. She pulled her shawl higher and knocked.
 
-The asylum on the Rue des Sœurs had been a convent once. You could still see it in the arches and the little stone niches where saints used to stand. The saints were gone. Someone had filled the niches with lamps, and the lamps burned with the same steady, painted glow as every other lamp in the city, as if madness, too, had to be kept presentable.
+The asylum on the Rue des Sœurs had been a convent once. Then the city had walled it, and kept on walling, until the asylum ran for streets in every direction: a quarter of its own, with its own lanes and yards and bell, that no one entered and no one left. You could still see the convent in the old gatehouse, in the arches and the little stone niches where saints used to stand. The saints were gone. Someone had filled the niches with lamps, and the lamps burned with the same steady, painted glow as every other lamp in the city, as if madness, too, had to be kept presentable.
 
-The porter looked at her basket, then at her gloves, and then at her face. She watched him decide what sort of woman she was.
+The guard at the wicket looked at her basket, then at her gloves, and then at her face. She watched him decide what sort of woman she was.
 
 "Charity," she said, before he could choose wrongly. "For the east ward."
 
-"The east ward doesn't get visitors, mademoiselle."
+"No one goes in, mademoiselle. No one comes out."
 
 "Then they'll be hungry for more than bread."
 
-She hadn't meant to say it aloud. He let her in anyway, perhaps because a lady who said strange things was easier to admit than to argue with.
+She hadn't meant to say it aloud. The guard looked at her for a long moment, and something in his face changed, as though she had spoken a word he had been waiting years to hear. He glanced once along the empty street. Then he unbarred the wicket.
+
+"East ward," he said quietly. "Keep to the left wall. If anyone asks, you came with the laundry."
+
+She went in before she could wonder why he would risk it.
 
 The east ward was long and cold, and it smelled of lye and something underneath the lye. Twenty beds stood in two rows. Most of the men lay facing the wall. One was singing very softly to himself, the same four notes over and over. Another watched her with the bright, eager eyes of someone who wanted to be chosen, and she felt the old shame rise: *how dare you shame your people*. She gave him bread first, quickly, so he wouldn't have to ask.
 
@@ -48,9 +52,7 @@ She took it.
 
 They ate in silence. The singing man had stopped singing. The light from the window was the ordinary grey of late afternoon, nothing like the warm, perfect glow of the lamps, and yet it felt more alive than anything she had seen all week.
 
-Near the door, a woman in an inmate's grey dress was sitting on a bench with her hands folded. Celestine hadn't noticed her come in. She was very beautiful, with the sort of face that belonged in a salon, not a ward, and she was watching the man by the window with complete attention. When she saw Celestine looking, she smiled. It was a lovely smile, but Celestine felt cold.
-
-The man had seen it too. He didn't look at the woman. He looked at Celestine, steadily, as if he were holding something out to her that she couldn't see.
+When at last she stood to go, he looked up at her steadily, as if he were holding something out to her that she couldn't see.
 
 "Will they let you come back?" he asked.
 

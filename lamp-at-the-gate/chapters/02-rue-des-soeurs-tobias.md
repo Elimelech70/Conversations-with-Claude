@@ -2,7 +2,7 @@
 
 *Tobias*
 
-The door closed behind her, and the ward went back to its ordinary sounds: the drip from the cracked basin, the cough three beds down, the slow creak of the porter's chair in the corridor.
+The door closed behind her, and the ward went back to its ordinary sounds: the drip from the cracked basin, the cough three beds down, the slow tread of an orderly in the corridor.
 
 Tobias sat very still, holding the half of the bread she had left in his hand.
 
@@ -32,18 +32,6 @@ He realised his heart felt lighter. Not healed, and not free. But the weight tha
 
 Hope. That was the word. He had almost forgotten the shape of it.
 
-On the bench by the door, the woman in the grey dress stood and came towards him, smiling. She sat on the edge of his bed, as she did every evening, and laid her cool hand on his.
-
-"Who was she?" she asked softly. "A little do-gooder from the Faubourg? They come and go, you know. She won't be back."
-
-Yesterday he would have believed her. Yesterday her voice would have slid into him like smoke.
-
-Tonight he simply looked at her, and saw for the first time how carefully her smile was made.
-
-"Perhaps not," he said. "But she came."
-
-The woman's hand went still. Then she withdrew it and returned to her bench, and the corners of the room did not grow deeper behind her.
-
 Tobias lay back against the cold wall. Through the window, the painted lamps of the city were coming on one by one, warm and golden and perfectly even. He had hated them for months.
 
 Tonight he thought of her standing beneath them, and he found himself praying again, simply, the way he had once been taught. He prayed that she would see.
@@ -56,19 +44,31 @@ Then, for the first time in a long time, he slept without dreaming of the dark.
 
 She came three times.
 
-The second time she brought apples, and they talked about the old books she read in secret, the ones about what the city used to be. The third time she brought a book with half its pages missing, and they laughed until the singing man joined in without knowing why. Each time she left, the east ward stayed lighter for days. The men slept better. One of them asked the porter whether the lady would come again.
+The second time she brought apples, and they talked about the old books she read in secret, the ones about what the city used to be. The third time she brought a book with half its pages missing, and they laughed until the singing man joined in without knowing why. Each time she left, the east ward stayed lighter for days. The men slept better. One of them asked an orderly whether the lady would come again.
 
-The porter told the alienist.
+The orderly told the alienist.
 
 He came on a Thursday evening, as he always did, and stood a long while at the end of the ward watching Tobias, who didn't see him. Tobias was sitting by the window, turning an apple in his hands, and he was smiling. The alienist had kept him for many years and had never once seen him smile.
 
-He did not go to the bed. He went to the Marchand house instead.
+He did not go to the bed. He asked one question, softly, of the orderly: who had let her in?
 
-Madame Marchand received him in her best room, flattered and a little afraid, for everyone in the city knew whose favour he carried. He refused her tea. He spoke to her softly, as he spoke to everyone, about her daughter's visits, and the madman, and how such a thing might look if it were known. Then, still softly, he told her what would happen to her husband's position, and to her house, and to her daughter's prospects, if Celestine ever set foot in the Rue des Sœurs again.
+It did not take long to find out. The guard at the wicket was a quiet man called Bastien, who had kept that gate for nine years and never once been late. He had let in a woman with bread because, he said, the people inside were hungry, and someone should feed them. He didn't deny it. He didn't beg. When they asked him who he served, he said, "The king," and they understood that he did not mean the one who sat beneath the statue.
+
+They hanged him from the arch of the gatehouse at dawn, under the lamps in the saints' niches, and left him there for three days so that the whole quarter, inside the walls and out, would see what happened to those who opened doors.
+
+Then the alienist went to the Marchand house.
+
+Madame Marchand received him in her best room, flattered and a little afraid, for everyone in the city knew whose favour he carried. He refused her tea. He spoke to her softly, as he spoke to everyone, about her daughter's visits, and the madman, and how such a thing might look if it were known. Then, still softly, he told her about the guard. And he told her what would happen to her husband's place among the lords, and to her house, and to her daughter, if Celestine ever set foot in the Rue des Sœurs again.
 
 When he had gone, Madame Marchand sat for a long time without moving. Then she went upstairs.
 
-What happened in Celestine's room that night, the servants did not speak of. In the morning her door was locked from the outside, and her mother kept the key. A maid followed her everywhere from then on. When she asked about the east ward, her mother struck her across the face, the first time she had ever done so. When she asked a second time, it was worse.
+What happened in Celestine's room that night, the servants did not speak of. In the morning her door was locked from the outside, and her mother kept the key. A maid followed her everywhere from then on. When she asked about the east ward, her mother struck her across the face, the first time she had ever done so. When she asked a second time, her mother told her about Bastien: his name, his nine years, the three days on the arch.
+
+"That is what you are," her mother said. "That is what happens to the people who come near you."
+
+Celestine did not ask a third time.
+
+A week later the maid, careless, left the door unlocked. Celestine stood looking at it for a long while. Then she went to it, turned the key in the lock herself, and gave the key back to her mother at supper without a word.
 
 She did not come a fourth time.
 
@@ -76,7 +76,7 @@ At the asylum, the alienist sat alone in his study with the lamp turned low and 
 
 They came.
 
-From that night on, the east ward was never quiet again after the lamps were lit. The weight came back to Tobias's chest, heavier than before. Hands he could not see pressed on his throat until he woke choking. Shapes stood at the foot of his bed, darker than the dark, and whispered to him until dawn: *She isn't coming. She was never real. You imagined her, as you imagined all of it.* Some nights the porter's men came with straps, and the bruises came back to his wrists and jaw.
+From that night on, the east ward was never quiet again after the lamps were lit. The weight came back to Tobias's chest, heavier than before. Hands he could not see pressed on his throat until he woke choking. Shapes stood at the foot of his bed, darker than the dark, and whispered to him until dawn: *She isn't coming. She was never real. You imagined her, as you imagined all of it.* Some nights the orderlies came with straps, and the bruises came back to his wrists and jaw.
 
 He tried to remember what the messenger had shown him. He tried to stand, as he had once seen the darkness fall at another's feet. But he had only seen it. He had never been taught to do it himself. He didn't know the words or how to hold his ground. He was a child of the light who had never learned to fight.
 
