@@ -29,6 +29,9 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 ### The Painted City
 
 - It was once a kingdom of light, and is now hollow.
+- the king dies with son, and the lord's then vy for power
+- the are quite happy to have no king
+- the alienist grabs for power and happy to see rivals taken out.  A higher Patron begins to walk and assist him
 - The lanterns give the only real glow. There are beggars where once there were none, intolerance, and rule by terror.
 - Kindness is punished as condescension: *"Show nobility. Do not condescend. How dare you shame your people."*
 
@@ -36,9 +39,13 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 - It is pre-Enlightenment. People openly believe in the supernatural, but a personal encounter is still rare.
 - The elite keep secret who really holds the strings.
-- There are two councils: the Patron council above, and the king's council below. A veiled statue of a Patron sits in the seat of honour, above the king.
+- There are two councils: the Patron council above, and the lords's council once the king's below. A veiled statue of a Patron sits in the seat of honour, above the king.
+- the king's seat stays empty at foot of the  Patron statue 
+- the s
 - The Echelon, the human elite, rule quietly through puppets like Lucien.
 - Every human rank has a Patron over it: foot soldiers over the common people, higher ones over lieutenants, a great one over the king.
+-the sons of a patron typically dont spend much time with humans unless the war.  the first one to stay with them is Odiels son and he takes the throne
+-on his parade to take the reign their is an eclipse, felt and stays over the land.  the next day the sun rises seems to be weaker in the city
 - The Patrons' children are larger, stronger and feared. They are seldom seen and revered when they appear. Their wrath sets rivers of blood and dark power flowing, but it can be bound, and peace makes them flee.
 - Lesser Patrons can be sent away. The higher, more evil ones can be sent to the abyss ahead of time.
 
