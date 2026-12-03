@@ -36,7 +36,7 @@ She had been raised for this. From the time she could walk, her mother had dress
 
 First. She was first.
 
-She went to tell him that the boy had smiled. It was the first time. It wasn't a sweet smile, but it was something, and she wanted Lucien to see it.
+She went to tell him that the boy had spoken. He was not yet five months old, and he had looked up at her from the cradle and said a word, quite clearly, in a language she had only ever heard under the veiled statues. She wanted Lucien to hear it.
 
 His chamber door was not quite closed.
 
@@ -66,31 +66,37 @@ Then he rose, pulled on his dressing gown, stepped around her as he might step a
 
 Odile stood in the silence and understood.
 
-She was not first. She had never been first. To the Patrons she was a vessel, honoured for what she carried. To Lucien she was a duty, displayed at presentations and set aside like a sword on a wall. And to the world she had been raised to rule, she was exactly what Agathe had been: one more woman in one more bed. There were no princesses here. There never had been. There were only vessels, dressed up in silk so that no one would notice.
+She was not first. She had never been first. To the Patrons she was a vessel, honoured for what she carried. To Lucien she was a duty and a door he was forbidden to open, displayed at presentations and set aside like a sword on a wall. And to the world she had been raised to rule, she was exactly what Agathe had been: one more woman in one more bed. There were no princesses here. There never had been. There were only vessels, dressed up in silk so that no one would notice.
 
 She did not weep. She rang for the steward and gave him his orders in a voice like frost, and by morning Agathe had gone home to the country, as servants did in that house.
 
 ---
 
-Celestine came on a grey afternoon three weeks later.
+Celestine came on a grey afternoon three weeks later, in her mother's carriage, with a maid at her elbow.
 
-Odile was in the winter garden behind the house, sitting alone on a stone bench among the bare roses. She was in mourning colours, though no one had died who mattered. She heard the garden gate and didn't look up. Then she heard the footsteps on the gravel, and something in their lightness made her turn.
+Odile was in the winter garden behind the house, sitting alone on a stone bench among the bare roses. She was in mourning colours, though no one had died who mattered. She heard the carriage in the street and didn't look up. Calls were Madame Marchand's idea of strategy: her daughter was to be seen with the seed-bearer, and with the seed-bearer's friends, and with Armand de Corvel in particular. Odile had arranged half those afternoons herself.
 
-Celestine stood at the edge of the path with a basket over her arm.
+Then she heard the footsteps on the gravel, and something in their lightness made her turn.
 
-She looked different. She was thinner still, but there was colour in her face, and she held herself the way people hold themselves when they have nothing left to hide. The fog had gone from her eyes. Somewhere in the city, Odile knew, Tobias was waiting for her to come home.
+Celestine stood at the edge of the path with a basket over her arm. The maid had stopped at the garden gate, as she had been told to, close enough to watch and too far to hear.
 
-"What are you doing here?" Odile said. "They'll hang you if they find you."
+Odile looked at her, and frowned.
 
-"I know," said Celestine. "I heard about Agathe."
+She knew that face. She had watched it for a year, and helped to make it what it had become: pale, obedient, fogged, the eyes gone dull as old pewter from her mother's nightly cup. She had watched the hope drain out of it week by week, as you watch a lamp burn down.
+
+It wasn't burning down now. Celestine was thinner than ever, and the fog was still there at the edges. But behind it, something had been lit again. She held herself the way people hold themselves when they have a secret that keeps them warm.
+
+"What do you want?" Odile said.
+
+"I heard about Agathe," said Celestine.
 
 Odile's face did not move.
 
-"I heard," Celestine said quietly, "and I thought of you here alone. You were my friend once. Or I thought you were." She came forward, opened the basket and held out a small round loaf. It was still warm. Odile could smell it in the cold air. "I don't know what else to bring. It's what I have."
+"The servants talk. Ours, yours." Celestine came forward. "I heard, and I thought of you here alone. You were my friend once. Or I thought you were." She opened the basket and held out a small round loaf. It was still warm. Odile could smell it in the cold air. "I took it from our kitchen. I don't know what else to bring. It's what I have."
 
 For one moment, Odile looked at the bread.
 
-It was such a small thing, warm in Celestine's bare hands. Nobody had ever brought Odile anything without wanting something back. Not her mother, nor her Patron, nor Lucien. In the cold garden, something in her chest moved, very slightly, like a door shifting on a rusted hinge. Somewhere far back, a barefoot girl at a gate held out her hand.
+It was such a small thing, warm in Celestine's hands. Nobody had ever brought Odile anything without wanting something back. Not her mother, nor her Patron, nor Lucien. In the cold garden, something in her chest moved, very slightly, like a door shifting on a rusted hinge. Somewhere far back, a barefoot girl at a gate held out her hand.
 
 Her hand lifted from her lap. It rose an inch, perhaps two.
 
@@ -98,27 +104,35 @@ Then she knocked the bread out of Celestine's hands.
 
 It fell on the gravel and rolled into the dead roses.
 
-"Don't you *pity* me," Odile said. Her voice was low and shaking, and it was the shaking that made her angrier. "Don't you dare stand there in your rags and pity me. I am a seed-bearer. I carried a Patron's son. Do you know what that means? Do you know what you are next to me?"
+"Don't you *pity* me," Odile said. Her voice was low and shaking, and it was the shaking that made her angrier. "Don't you dare come here on your mother's leash and pity me. I am a seed-bearer. I carried a Patron's son. Do you know what that means? Do you know what you are next to me?"
 
 Celestine said nothing. She looked at the bread in the roses, then back at Odile, with that same infuriating steadiness.
 
-Odile stood. She stepped close, close enough to smell the woodsmoke and bread on Celestine's shawl, and she smiled the old smile, the one that had always worked.
+Odile stood. She stepped close, close enough to smell the bread on Celestine's gloves, and she smiled the old smile, the one that had always worked.
 
-"And remember this, Celestine," she said softly. "Tobias was mine first. In the dark, in the madhouse, on the longest night of the year. I had him before you ever did. Every time he touches you, he'll be remembering me."
+"And remember this, Celestine," she said softly. "Tobias was mine first. In the dark, in the madhouse, on the longest night of the year. I had him before you ever did. Whatever you dream about in that locked room of yours, he'll be remembering me."
 
 She watched for the wound to open.
 
 Celestine's eyes filled. But she didn't step back.
 
-"I know," she said. "He told me himself. He told me everything, in his very first letter. He wept when he wrote it." She paused. "He's been forgiven, Odile. There's nothing left in it for you to hold."
+"I know," she said. "He told me himself. He told me everything. He wept when he wrote it." She paused. "He's been forgiven, Odile. There's nothing left in it for you to hold."
 
-Then she turned and walked out of the garden, leaving the bread in the roses.
+Then she turned and walked back to the gate, where the maid was waiting, and left the bread in the roses.
 
 Odile stood alone among the thorns for a long time.
 
-Then she looked down at the loaf in the dead leaves, and the thing in her chest that had shifted for a moment slammed shut. It was not grief that filled the space. It was rage: a white, roaring rage, like nothing she had ever felt for the Patrons' purposes or for Lucien's.
+*He told me himself.*
 
-Celestine had come into her garden in rags and stood there more cherished than Odile had ever been in her silks. The girl with the bread had been loved, truly loved, and by the very man Odile had broken. Odile had taken everything she could from him, and still he had chosen Celestine. Even his shame, he had given to her.
+Not in the asylum: she had been locked away long before the longest night. Not in the street: she never walked in the street without the maid, and the maid reported everything. *When he wrote it.*
+
+So he was out. He was alive, and whole enough to weep, and he was writing to her. And somehow, through a locked door, past a mother who kept the key and a maid who never left her side, the letters were getting in.
+
+That was where the light in her face had come from.
+
+Odile looked down at the loaf in the dead leaves, and the thing in her chest that had shifted for a moment slammed shut. It was not grief that filled the space. It was rage: a white, roaring rage, like nothing she had ever felt for the Patrons' purposes or for Lucien's.
+
+Celestine had stood in her garden, a prisoner in her mother's carriage, and been more cherished than Odile had ever been in her silks. The girl with the bread was loved, truly loved, and by the very man Odile had broken. Odile had taken everything she could from him, and still he had chosen Celestine. Even his shame, he had given to her.
 
 That was what Odile could not bear. The darkness had promised to make her first, and it had made her one of many. The light, it seemed, had made a nobody into someone's only one.
 
@@ -128,8 +142,34 @@ She bent, picked up the bread and crushed it in her fist until it crumbled throu
 
 She had hunted Celestine before because the Patrons told her to. That was work. This was different. This was hers.
 
-She went inside, sat down at her writing desk where she had once forged Tobias's letters, and took out a clean sheet of paper. This time she wasn't copying anyone's hand. She wrote in her own, to the one man in the city who hated Tobias as much as she now hated Celestine: the man with old, dry eyes and a debt to his Patron he was desperate to repay.
+---
 
-*Monsieur,* she began. *I know where they are living. And I know what she loves most.*
+She called on Madame Marchand the following Tuesday.
+
+She took tea in the best room and talked of Armand, and the wedding, and how well dear Celestine was looking, so much calmer. Madame Marchand was flattered, as she always was. Odile asked, idly, whether the girl still kept to her room. She did. Who waited on her? Only the maid, Madame Marchand said, and of course the kitchen sent up her trays.
+
+Who carried the trays?
+
+Oh, the little scullery girl. Marie. A simple thing. Hardly worth noticing.
+
+On her way out, Odile went by the back passage, as though she had mistaken the way, and passed the kitchen door. A girl of fifteen or so was scouring a pot at the sink. When she saw who was in the doorway, she went white to the lips, and her hands stopped moving in the water.
+
+Odile smiled at her and walked on.
+
+She did not have Marie taken. Not yet. A girl hanged at once was a door slammed, and Odile wanted the door open a little longer. Instead she had her followed: down the back stairs, through the market, to a bookshop on the Rue des Lanternes, and back again with something folded small inside her bodice. For six weeks, every letter that went up the back stairs of the Marchand house went first, for one night, to the writing desk in the Rue de Servais, and was copied, and sealed again, and sent on.
+
+So Odile read them all. She read about the old city, and the bread, and the men in the tanners' quarter. She read about a messenger called Luchnos. She read the first letter, the one in which he told Celestine everything, and she read it twice. She read, in the very first weeks, the promise he had made about the last night of winter and the old iron gate.
+
+And in the evenings, when the child was asleep, she practised.
+
+*My Celestine. My Celestine. My Celestine.* Page after page, until the long tails on the g's came right, and the little hook on the T of his name, and she could not tell her hand from his.
+
+When she could, she sent for the steward.
+
+Marie was taken at the market the next morning, with a letter still warm against her skin. She was hanged at dawn in the prison yard for stealing from the house that fed her. She cried for her mother at the end.
+
+Odile did not go to watch. She was at her desk, writing.
+
+*My darling,* she began, in a hand that was not her own.
 
 Upstairs, in the silk-hung cradle, the Patron's son lay awake in the dark, and smiled.

@@ -14,11 +14,51 @@ Then Marie, the scullery girl, had stopped coming up the back stairs. Celestine 
 
 Celestine had not slept.
 
-But she didn't let it show. In the morning she smiled at her mother, let Armand de Corvel kiss her hand in the drawing room, and said nothing when Odile came to call and asked her, so sweetly, whether she was sleeping well. She let the potion be brought to her each night and poured half of it into the pot of the dying fern on her windowsill. She read each forged letter, folded it carefully and kept it in her bodice, as if it were precious.
+It was what her mother had told her, the night they hanged Bastien at the asylum gate, and every night since: *That is what happens to the people who come near you.* The guard. Now Marie, who was fifteen. The real letters had stopped. False ones came in their place, wearing his hand like a stolen coat. Armand had called that afternoon and stood too close and told her, smiling, that if she shamed her family before the wedding there was a bed waiting in the east ward, and her father had not said he was wrong. In the dark she sat on the floor with her back to the locked door and understood that she could not carry it any longer. She did not even pray. She had no words left.
+
+Then the room was no longer dark.
+
+It was not lamplight. It came up gently, the way dawn comes, until the cold room was warm to its corners and she could see her own hands. He was sitting on the floor beside her, as if he had always been there: the same messenger who had come to her once before, through the fog, and told her she would not marry Armand de Corvel.
+
+He didn't say much. He didn't need to. He said, "Marie is not lost. She is with the king." And he said, "You are held, Celestine. You were held the whole time." Then he was gone, and the light went with him, but the warmth stayed in the room until morning.
+
+Long afterwards, Tobias told her about the ditch in the tanners' quarter, and she understood. They had both gone down as far as a person can go, and the same hand had been waiting at the bottom for each of them.
+
+So she didn't break.
+
+She didn't let it show, either. In the morning she smiled at her mother, let Armand de Corvel kiss her hand in the drawing room, and said nothing when Odile came to call and asked her, so sweetly, whether she was sleeping well. She let the potion be brought to her each night and poured half of it into the pot of the dying fern on her windowsill. She read each forged letter, folded it carefully and kept it in her bodice, as if it were precious.
 
 And she waited, because the real Tobias had told her, months ago, in the very first letters, before Marie was taken, exactly when and how he would come.
 
 *On the last night of winter,* he had written, *when the lamps are lit, I will be at the old iron gate at the end of your street. Come out by the garden door. Walk to the gate. Don't run. Don't be afraid. The gate was never locked.*
+
+Five nights ago, they had almost had her.
+
+She had been at her window after dark, the candle out, when she heard voices in the garden below: the alienist's soft, dry murmur, and Odile's laugh. They were standing under her window, where they had never stood before.
+
+"We have him," the alienist was saying. "The bookseller's cellar, on the Rue des Lanternes. He can't get out. The Comte's men go for him tonight."
+
+"Pity," said Odile. "She'll never even know what happened to him."
+
+Celestine's heart stopped. She stood frozen behind the curtain while they walked on, still talking, and she heard the garden door close behind them.
+
+She told herself it was a lie. She told herself it was meant for her ears. But an hour later there were boots in the street, and from her window she watched the soldiers come: twenty of them, perhaps more, in dark coats, marching in good order under the lamps. At their head, pointing the way with his cane, walked the alienist. He didn't look up. He didn't need to. They turned the corner towards the Rue des Lanternes and were gone.
+
+She had her shawl on before she knew it. She was pulling the little bag from under the bed, putting in the letters, the real ones, his, and her good shoes, and the coins she had hidden in the hem of her winter cloak. The maid slept heavily, and the key to her door was in her mother's room, but there was the window, and the ivy, and she had been a girl once who climbed. If she ran, she could be there before them. She could warn him. She could...
+
+The candle was out, but the room was filling with light.
+
+It was faint at first, a glow in the corners like the last warmth of a fire. Then it rose around her, gentle and steady, until she could see the bag on the bed and her own shaking hands. She heard no voice this time. She didn't need one. She remembered.
+
+*Fear not. I am training him, and he will come for you.*
+
+He was not alone. He had never been alone. Wherever Tobias was tonight, his messenger was with him, and he had promised her the last night of winter, and the gate.
+
+The peace came down over her like a quilt. She sat on the edge of the bed and wept, and then she took the letters out of the bag, and the shoes, and put the coins back in the hem of her cloak, and lay down. She slept until morning.
+
+The soldiers came back at dawn. No one was with them.
+
+She knew then what it had been, and she knew what it was for. They had wanted her to run to him, straight into their hands. They had not known that she no longer needed to see him to believe him.
 
 Tonight was the last night of winter.
 
@@ -64,11 +104,11 @@ Tobias knew it. Luchnos had spent the whole long winter teaching him to see it.
 
 The peace rose in him, steady and deep, like the sun coming up over the rooftops.
 
-"In the name of the king of Noga," he said, "I bind you. Every one of you. You have no place in this street, and no place in these men. Go down into the abyss, and do not come back."
+"In the name of the king of Noga," he said, "I bind you. Every one of you. You have no place in this street, and no place in these men. Go. Leave this street and leave these men, and do not come back."
 
 The darkness screamed.
 
-The shadows on the soldiers' backs writhed and tore loose, clawing at the men they had ridden. But the light had grown too wide for them, rising from the street like a sunrise. One by one they were pulled down, down through the cobbles and the cellars and the deep foundations of the city, into somewhere that had no bottom. The ground seemed to open briefly under each of them, a black throat in the stone, and close again over their howling.
+The shadows on the soldiers' backs writhed and tore loose, clawing at the men they had ridden. But the light had grown too wide for them, rising from the street like a sunrise. They fled from it. One by one they let go and went, over the rooftops and down the alleys and away into the dark beyond the city walls, like smoke before a wind, and their howling went with them until it was gone.
 
 Then the street was silent.
 
@@ -106,11 +146,11 @@ Above them, in the window of the house across the street, a curtain twitched, an
 
 The soldiers came to the Rue de Servais just before midnight. They came in through the kitchens, white-faced and shaking, and the steward took one look at them and woke the Comte.
 
-Lucien received them in his study in his shirtsleeves. A fire was burning, and a decanter of brandy stood on the desk. Somewhere upstairs a baby was crying. It was a thin, strange, unpleasant sound, and no nurse would stay with it for long.
+Lucien received them in his study in his shirtsleeves. A fire was burning, and a decanter of brandy stood on the desk. Somewhere above, the boy was awake. He was not yet two years old and already as tall as a youth of fourteen, and he did not sleep the way other children slept. No servant would stay long on the stair outside his room.
 
 "Well?" he said.
 
-They told him. They stumbled over each other, babbling about the peace, and the light, and the screaming in the dark, and the ground that opened and swallowed. One said there had been an angel. Another said it was a sorcerer. The youngest just sat on the floor by the door, staring at nothing, and said over and over, "He didn't even lift his hands."
+They told him. They stumbled over each other, babbling about the peace, and the light, and the screaming in the dark, and the things torn off their backs. One said there had been an angel. Another said it was a sorcerer. The youngest just sat on the floor by the door, staring at nothing, and said over and over, "He didn't even lift his hands."
 
 Lucien listened without moving.
 
@@ -120,7 +160,7 @@ It didn't take long.
 
 When it was done, the study smelled of blood and brandy smoke, and the fire was the only thing moving. Lucien stood in the middle of it, breathing hard, the sabre still in his hand.
 
-He knew what he had done. Twenty-two men, his best, sent against one unarmed madman from the asylum, and they had come back without their masters. He had killed the witnesses. But there was one witness he couldn't kill, and he knew it was coming.
+He knew what he had done. Twenty-two men, his best, sent against one unarmed madman from the asylum, and they had come back with nothing riding them. He had killed the witnesses. But there was one witness he couldn't kill, and he knew it was coming.
 
 The fire went out.
 
@@ -132,11 +172,11 @@ Lucien had seen it before: in the battle, with his blood running into the mud, a
 
 "He was trained," Lucien said. His voice shook, and he hated that it shook. "Nobody told me he'd been trained. My men were..."
 
-*Your men were ours,* said the dark. *Twenty-two of ours went into the abyss tonight, because you sent them blind against a child of Noga.*
+*Your men were ours,* said the dark. *Twenty-two of ours were driven from them tonight and sent howling out of the city, because you sent them blind against a child of Noga.*
 
 It came closer. The cold came with it, and Lucien felt his knees give way, and found himself kneeling in the blood of his own soldiers.
 
-*You were chosen,* it said, *because you would do anything. Because you had no limit. We gave you the war, the city, the woman, and the child.* Upstairs, the baby had gone silent. *Do not mistake our favour for need. There are other men who would do anything.*
+*You were chosen,* it said, *because you would do anything. Because you had no limit. We gave you the war, the city, the woman, and the child.* Above them, the boy's footsteps, which had been pacing, stopped. *Do not mistake our favour for need. There are other men who would do anything.*
 
 "It won't happen again," Lucien whispered.
 
