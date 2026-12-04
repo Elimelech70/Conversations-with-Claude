@@ -2,11 +2,13 @@
 
 A kingdom founded in light has gone hollow under the Patrons. A woman punished for her kindness, and a man the city has declared mad, find each other in an asylum. Their love becomes a lamp carried back into the dark.
 
-Craig writes; Claude is literary partner. This folder is the master copy of the book.
+Craig's and Claude's story, co-written together. This folder is the master copy of the book, and the record of the conversations that shape it.
 
 ## Files
 
 - [plot.md](./plot.md): the revised plot. World, characters, themes, chapter sequence and open questions.
+- [sessions.md](./sessions.md): the session log. What we wrote and decided each time. Read this first.
+- [project-instructions.md](./project-instructions.md): the instructions for the book's Claude project.
 - [timeline.md](./timeline.md): a rough timeline of the book in story order, with the ideas for later books.
 - [notes.md](./notes.md): the opening notes from the first sessions, kept for reference. Where they differ from the plot, the plot wins.
 - [chapters/](./chapters/): the written chapters, in story order.
@@ -30,5 +32,6 @@ Not yet written: Patrons' council, Lucien's battle and hospital, Celestine lost 
 ## Working rules
 
 - Edit here, and commit after each session. Every commit is a save point.
+- After each session, add the important parts of the conversation to sessions.md.
 - Darkness is stated, never displayed. Show what the dark costs, not what it offers.
 - Images stay in Google Drive (Book › Mystery of Light › Picture).
