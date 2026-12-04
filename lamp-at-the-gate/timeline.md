@@ -44,6 +44,10 @@ Told through legend, memory or conversation, not as live chapters.
 | 9b | **Perrin in la place du marché.** Peace carries authority. | — | ⬜ |
 | 9c | **The fire, the terrors, the lamp at the gate.** Grégoria hands Tobias the oil. | 04a The Fire in La Place | ✏️ |
 | 9d | **Grégoria's studio, the first hearth.** Tobias tells them about Celestine; Grégoria knows the room for the letters. | — | ⬜ |
+| 9e | **Provision:** the shopkeeper's repairs, paid work, jobs for the community, help for Grégoria. | — | ⬜ |
+| 9f | **The derelict studio next door** rented and slowly rebuilt. | — | ⬜ |
+| 9g | **The first letter to Celestine** in the bread basket: *I am free.* The chapel meeting with Grégoria. | 04b Keep It Lit | ✏️ |
+| 9h | **The sick child healed.** Renown spreads; the alchemist summons Lucien. **(order open)** | — | ⬜ |
 | 10 | **Celestine fogged.** The alienist's potion for her too. | 05 The Potion | ✅ |
 | 11 | **The courtship.** Armand de Corvel, a two-year engagement. | — | ⬜ |
 | 12 | **Odile and Lucien.** He is given her and the Patron's son. | (inside 06) | ✅ partly |

@@ -123,6 +123,21 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 - **The way to Celestine.** Tobias tells the men about the well-dressed lady who fed him and visited him in the asylum until she was prevented, and how he longs to see her again. Grégoria knows her: she has encouraged Celestine through her hard life, and she knew the guard who got Celestine into the asylum. She knows the room through which Tobias can get letters delivered to her.
 - **The pattern.** Grégoria has been led by Luchnos to make this way possible, because Tobias and Celestine's love is the perfect representation of the bride and the groom. From that deep love comes the pattern for the community. *(Claude)* She is like the friend of the bridegroom: *"He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice: this my joy therefore is fulfilled."* (John 3:29, KJV)
 
+### God provides: work, renown and the first move against them (added 04/12/2026, later that evening)
+
+- **Perrin's apple.** He doesn't eat it because, after the streets, you keep things for later: he isn't yet confident that something good will continue. *(Claude)* His real healing is the night he eats without thinking about tomorrow.
+- **God provides, not handouts.** The very next day, the next provision comes. A shopkeeper has had an incident and needs help with repairs. The men help him and he pays them. He comes to trust them, and he knows enough people in the community who need work, so the men begin serving the community in jobs.
+- **Enough, and more.** With an income they have enough for themselves and can help Grégoria too. That is the beginning.
+- **The studio next door.** In time they rent one of the abandoned studios next door, which no one can use because it's too disrepaired, and slowly rebuild it. Again, the community grows.
+- **Discerning the spirits.** As they learn to discern, they see a little child with a dreadful cough, pale, and realise it isn't only illness: one of the Patrons' minions is causing the sickness and misery. Tobias commands it to go, and the child is suddenly made whole.
+- **Renown.** Word starts to spread in earnest, and it reaches Lucien. The alchemist brings Lucien into his offices and commands something to be done. Lucien is eager to do it, because the alchemist is one of the key players among the lords contending for power.
+- **Placement is open:** Craig is considering where this sits in the timeline. *(Claude)* The child's healing might come after the studio is rebuilt, so the community has something real to lose when Lucien moves.
+
+### Celestine and the letters through Grégoria (added 04/12/2026; drafted: [Keep It Lit](./chapters/04b-keep-it-lit.md))
+
+- The first letter reaches Celestine slipped between the loaves in Grégoria's basket: *I am free.*
+- Celestine wonders how the letter got to her. The next letter tells her where she can start picking them up, and Grégoria meets her there. *(Claude's draft: the chapel of Saint-Clair, Thursdays at the bell for vespers.)*
+
 ### The letters and the separation
 
 14. **Luchnos visits Celestine.** In her locked room, through the fog, the same messenger comes to her: *"You will not marry Armand de Corvel. Tobias will find you, and you will both escape. Fear not. I am training him, and he will come for you."*
@@ -172,6 +187,8 @@ The big-picture world (the Patron hierarchy, the abyss, the king's return) is th
   - The letters: The Potion has Tobias hidden above Gautier's bookshop, with Gautier carrying the letters, and the plot routes them through a friend in the Marchand house (Marie). Where does Grégoria's room fit: does it replace Gautier's shop, or sit alongside it?
   - The market chapter places Tobias free in the city before The Potion, which opens with him already taking shelter with Gautier. The order of the two needs settling.
   - Is "the four of them" Tobias, Perrin, the wagon man and Grégoria, or does it include someone else?
+  - "The alchemist" who summons Lucien: is this the alienist, or a new character among the lords? (Craig said "alchemist".)
+  - Celestine's first letter (*I am free*) now arrives through Grégoria before any meeting. The plot has the street meeting first, then the letters through Marie, which Odile intercepts. How do the two routes fit together?
 - How does the king of Noga relate to "the One"?
 - Can any of the Patrons' children turn? (Left open on purpose.)
 - **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. Tobias is released from the asylum just before Odile's first child is born. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.

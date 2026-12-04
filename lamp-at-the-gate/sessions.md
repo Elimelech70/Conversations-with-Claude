@@ -28,3 +28,12 @@
 **Open**
 - Is Grégoria's guard Bastien? Does her letter room replace Gautier's shop or sit beside it? Where the market chapter sits against The Potion. Who "the four" are. (All in plot.md, Open questions.)
 - Craig is setting up a Claude project for the book, with this repo as its source.
+
+**Later the same evening (by voice)**
+- Craig decided: this is Craig's and Claude's story, co-written, and GitHub holds the important parts of our chats. Added this log and project-instructions.md.
+- Craig: Perrin keeps his apple because, after the streets, you keep things for later.
+- Craig: God provides, not handouts. A shopkeeper's repairs lead to paid work, jobs for the community, help for Grégoria, and in time the derelict studio next door, rebuilt.
+- Craig: as they learn to discern spirits, Tobias commands a Patron's minion out of a sick child, who is made whole. Renown reaches Lucien; the alchemist summons him and commands something be done. Lucien is eager, because the alchemist is a key player among the lords. Placement still to consider.
+- Craig: Celestine works out that the first letter came through the bread; the next letter tells her where to pick them up, and Grégoria meets her there.
+- Claude drafted [Keep It Lit](./chapters/04b-keep-it-lit.md): *I am free* in the bread basket, and the chapel of Saint-Clair. Craig: "Oh, that is so beautiful."
+- Open: is the alchemist the alienist? How does the Grégoria letter route fit with Marie and Odile's interception?

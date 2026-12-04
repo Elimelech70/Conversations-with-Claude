@@ -22,6 +22,7 @@ Craig's and Claude's story, co-written together. This folder is the master copy 
 | 03 | [The Lady in Grey](./chapters/03-the-lady-in-grey.md) | Tobias, Odile | Revised 03/12: seeding in the biblical register |
 | 04 | [Where the Light Finds Him](./chapters/04-where-the-light-finds-him.md) | Tobias | Complies |
 | 04a | [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md) | Tobias | Claude's draft 04/12 for Craig to rework; Grégoria at the gate |
+| 04b | [Keep It Lit](./chapters/04b-keep-it-lit.md) | Celestine | Claude's draft 04/12: the first letter; Grégoria at the chapel |
 | 05 | [The Potion](./chapters/05-the-potion.md) | Celestine, Tobias | Rewritten 03/12: Celestine fogged; the street meeting; the first letter |
 | 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Revised 03/12: visit while Celestine is captive; Marie; the forgeries |
 | 07 | [The Last Letter](./chapters/07-the-last-letter.md) | Tobias | Revised 03/12 to the plot |
