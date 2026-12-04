@@ -66,6 +66,9 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 | **The alienist** | Echelon physician | 150 to 200 years old; held Tobias as a child; signs the light away as madness |
 | **Luchnos** | Messenger of the king of Noga | Walks with Tobias; teaches love, equity and non-partiality |
 | **The wise traveller** | Tobias's first teacher | Planted the truth, then had to leave |
+| **Grégoria** ("The Watcher") | Keeps the lamp at the city gate | From Greek γρηγορέω (*grēgoreō*, gray-GOR-eh-oh), "to keep watch", Jesus's word in Gethsemane. Has seen the comings and goings and kept the light alone for years, hoping someone would come to keep it. Led by Luchnos to make the way for Tobias and Celestine; encourages them both |
+| **Perrin** | The weighed-down man in la place du marché | Hungry and stumbling; the first life Tobias's peace lifts. The glow returns to his eyes and he stands taller |
+| **The wagon man** (unnamed) | Market trader | Tobias settles his spilled wagon; he shares his food and is the first to speak of the shadows |
 | **Gautier** | Bookseller, Rue des Lanternes | Hides Tobias and carries the letters; the alienist took his son |
 | **The asylum lady (Odile)** | Odile, posing as an inmate | Sent once Celestine is kept away; seduces Tobias to prove herself to her Patron |
 | **Armand de Corvel** (Lucien's friend) | From Odile's circle | Courts Celestine; betrothed to her for spring; cold, power-hungry, brutal to the poor |
@@ -106,6 +109,19 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 12. **Odile and Lucien.** Odile wears silk as the vestment of one chosen to bear a Patron's seed. As a mark of the Patrons' favour, Lucien is given her and the child to parent, fully aware the son is a Patron's. In their world that is the highest honour a man can receive.
     - *(Claude)* Two lies, one child: in public the child is Lucien's honour; in private Odile tells Tobias it is his. The child also becomes the Patrons' eyes inside Lucien's house. Its birth shows plainly that it is not of human origin.
 13. **The street meeting (The Potion, needs revising).** Months later, Tobias, following the ember, finds Celestine in the street. The light and hope are rekindled, but he is too ashamed to think of her as more than a lady who helps him out of charity, kindness and love.
+
+### The market and the first hearth (added 04/12/2026)
+
+*Sits between the ditch and the street meeting. Drafted: [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md).*
+
+- **The wagon.** On the way into the city a horse jumps and a wagon spills its food. Tobias helps and settles the wagon man, who gives him fruit and food, since he has nothing. *(Not yet written.)*
+- **Perrin.** In la place du marché, amid contention and aggression, Tobias sees a hungry, stumbling, weighed-down man. Luchnos tells him not just to greet him with peace but to speak and feel it. Peace carries authority: the darkness lifts off Perrin, the glow returns to his eyes and he stands taller. Tobias shares the wagon man's food with him: shared, not given. His peace also pushes out the Patron's minion, though he doesn't notice. *(Not yet written.)*
+- **The fire (drafted).** Tobias and Perrin help the wagon man set up his stall, sit by the fire, and the three begin to talk about the shadows. That is how the community begins.
+- **The terrors return (drafted).** That night the asylum's terrors come back, sensing the disruption. Tobias speaks peace and drives them to the edges.
+- **The lamp at the gate (drafted).** Grégoria tends the lamp. "That's how it always starts, child. Never with a sword. With bread, and someone sitting down beside someone else." She hands Tobias the oil jar: tomorrow he keeps the light.
+- **Grégoria's studio.** She has a place of her own, like a studio, big enough for the four of them. It is the first hearth, where the community really begins: a door, a table, a lamp in the window. *(Claude)* An opening image: Grégoria setting out four cups when she has only ever needed one.
+- **The way to Celestine.** Tobias tells the men about the well-dressed lady who fed him and visited him in the asylum until she was prevented, and how he longs to see her again. Grégoria knows her: she has encouraged Celestine through her hard life, and she knew the guard who got Celestine into the asylum. She knows the room through which Tobias can get letters delivered to her.
+- **The pattern.** Grégoria has been led by Luchnos to make this way possible, because Tobias and Celestine's love is the perfect representation of the bride and the groom. From that deep love comes the pattern for the community. *(Claude)* She is like the friend of the bridegroom: *"He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice: this my joy therefore is fulfilled."* (John 3:29, KJV)
 
 ### The letters and the separation
 
@@ -151,6 +167,11 @@ The big-picture world (the Patron hierarchy, the abyss, the king's return) is th
 
 ## Open questions
 
+- **Grégoria and the existing chapters (04/12/2026):**
+  - The guard Grégoria knew: is he Bastien, hanged on the gatehouse arch in chapter 02? If so, his death is her grief too.
+  - The letters: The Potion has Tobias hidden above Gautier's bookshop, with Gautier carrying the letters, and the plot routes them through a friend in the Marchand house (Marie). Where does Grégoria's room fit: does it replace Gautier's shop, or sit alongside it?
+  - The market chapter places Tobias free in the city before The Potion, which opens with him already taking shelter with Gautier. The order of the two needs settling.
+  - Is "the four of them" Tobias, Perrin, the wagon man and Grégoria, or does it include someone else?
 - How does the king of Noga relate to "the One"?
 - Can any of the Patrons' children turn? (Left open on purpose.)
 - **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. Tobias is released from the asylum just before Odile's first child is born. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.

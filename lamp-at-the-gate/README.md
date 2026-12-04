@@ -18,6 +18,7 @@ Craig writes; Claude is literary partner. This folder is the master copy of the 
 | 02 | [The House on the Rue des Sœurs, with The Three Visits](./chapters/02-rue-des-soeurs-tobias.md) | Tobias | Revised 03/12: Bastien hanged; Celestine locks her own door |
 | 03 | [The Lady in Grey](./chapters/03-the-lady-in-grey.md) | Tobias, Odile | Revised 03/12: seeding in the biblical register |
 | 04 | [Where the Light Finds Him](./chapters/04-where-the-light-finds-him.md) | Tobias | Complies |
+| 04a | [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md) | Tobias | Claude's draft 04/12 for Craig to rework; Grégoria at the gate |
 | 05 | [The Potion](./chapters/05-the-potion.md) | Celestine, Tobias | Rewritten 03/12: Celestine fogged; the street meeting; the first letter |
 | 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Revised 03/12: visit while Celestine is captive; Marie; the forgeries |
 | 07 | [The Last Letter](./chapters/07-the-last-letter.md) | Tobias | Revised 03/12 to the plot |
