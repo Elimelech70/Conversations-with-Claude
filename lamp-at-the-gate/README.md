@@ -7,6 +7,7 @@ Craig writes; Claude is literary partner. This folder is the master copy of the 
 ## Files
 
 - [plot.md](./plot.md): the revised plot. World, characters, themes, chapter sequence and open questions.
+- [timeline.md](./timeline.md): a rough timeline of the book in story order, with the ideas for later books.
 - [notes.md](./notes.md): the opening notes from the first sessions, kept for reference. Where they differ from the plot, the plot wins.
 - [chapters/](./chapters/): the written chapters, in story order.
 
