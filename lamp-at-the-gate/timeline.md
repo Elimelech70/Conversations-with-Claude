@@ -54,6 +54,13 @@ Told through legend, memory or conversation, not as live chapters.
 | 12 | **Odile and Lucien.** He is given her and the Patron's son. | (inside 06) | ✅ partly |
 | 13 | **The street meeting.** Tobias finds Celestine in the street. | 05 The Potion | ✅ |
 
+### Close of Act II (perhaps: Craig, 05/12/2026)
+
+| Event | Status |
+|---|---|
+| **The son-king crowned.** Taken by his Patron father at six months in child form, he returns at one year as a man and takes the empty seat at his father's statue. The eclipse; the heaviness. | ⬜ |
+| **The son-king's council:** "Why don't you ask him yourself?" A lord dies. The only council scene in the book. | ⬜ |
+
 ### Act III: The letters and the separation
 
 | # | Event | Chapter | Status |
@@ -78,8 +85,6 @@ Told through legend, memory or conversation, not as live chapters.
 |---|---|
 | **The plain child.** The alienist takes Odile; the child is offered on a forest altar; the alienist wakes seared. | ⬜ |
 | **The flight.** Luchnos leads Tobias and Celestine to the altar; they rescue the child and name him **Shuvael**. **(How this sits around the army's attack: open.)** | ⬜ |
-| **The son-king.** Odile's son is taken by his Patron father for training at six months, in child form, and returns at one year as a man to take the empty seat at his father's statue. The eclipse; the heaviness. | ⬜ |
-| **The son-king's council:** "Why don't you ask him yourself?" The only council scene in the book (decided 05/12/2026). | ⬜ |
 | **The army falls.** Luchnos stands against it, and the king's presence breaks through. The son-king alone survives: "There was only one of us." | ⬜ |
 | **The lamp is lifted.** The first others walk through the gate. The rebellion, as community, is only beginning. | ⬜ |
 
@@ -107,5 +112,5 @@ Told through legend, memory or conversation, not as live chapters.
 
 - Where the market chapter and Grégoria's studio sit against The Potion (which opens with Tobias already at Gautier's).
 - How The Potion's market news ("the Comte de Servais had a son", a spring after Tobias's release) fits the short pregnancy.
-- The son-king's year against the two-year engagement: by the new timing he is crowned before the rescue, not after. Also The Gate's "not yet two years old" boy.
+- The son-king's coronation and council at the close of Act II (tentative) fits his one year against the two-year engagement: he is crowned before the letters season, and Celestine's wedding falls under his rule. Still to fix: The Gate's "not yet two years old" boy, and the ending's army scene now led by a king already crowned.
 - Celestine's two years need their own stages (the fog, the turn, small rebellions, the test).

@@ -18,6 +18,7 @@
 - The hungry girl and the carriage rebuke stay in Odile's story only.
 - Open: chapter 02 says her mother struck her for "the first time" after the asylum visits; needs changing.
 - No king's council in Act I: the seed-king isn't around yet. The council scene belongs to the son-king, later.
+- Perhaps: the son-king's coronation and council close Act II.
 - The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
 **Open**

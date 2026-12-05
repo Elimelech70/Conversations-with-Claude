@@ -170,7 +170,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 ### Still to place
 
-- ~~The king's council and the lord's death~~ Not in Act I (decided 05/12/2026): the seed-king isn't around yet. The council scene belongs to the son-king at the end of the book.
+- ~~The king's council and the lord's death~~ Not in Act I (decided 05/12/2026): the seed-king isn't around yet. The council scene belongs to the son-king, perhaps at the close of Act II, after his coronation at one year old (Craig, 05/12/2026, tentative). That also settles the clash between his one year and the two-year engagement.
 - Lucien's visitation, the offer of Odile, their first union, and his miracles.
 - Tobias's childhood, the traveller and his captivity (memories or conversation).
 - The fall of the first king (legend told in conversation).
