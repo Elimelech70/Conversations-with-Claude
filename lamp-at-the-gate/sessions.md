@@ -11,6 +11,7 @@
 - The first Patron's seed is born while Tobias is still in the asylum.
 - Odile parades her pregnancy to help break Tobias, but only once, because it's so short.
 - Because Odile can only visit and parade herself once, the alienist makes sure he keeps reminding Tobias of his shame.
+- Tobias is in the asylum because he wouldn't do what the alienist told him. The alienist was like the father he never had, who gave a lowly orphan a place he certainly didn't deserve. Such lack of regard and appreciation deserves nothing less.
 - The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
 **Open**
