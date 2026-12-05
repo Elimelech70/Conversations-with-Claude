@@ -77,7 +77,7 @@ Told through legend, memory or conversation, not as live chapters.
 |---|---|
 | **The plain child.** The alienist takes Odile; the child is offered on a forest altar; the alienist wakes seared. | ⬜ |
 | **The flight.** Luchnos leads Tobias and Celestine to the altar; they rescue the child and name him **Shuvael**. **(How this sits around the army's attack: open.)** | ⬜ |
-| **The son-king.** Odile's son grows to a man in a year or two, takes the empty seat at his father's statue. The eclipse; the heaviness. | ⬜ |
+| **The son-king.** Odile's son is taken by his Patron father for training at six months, in child form, and returns at one year as a man to take the empty seat at his father's statue. The eclipse; the heaviness. | ⬜ |
 | **The son-king's council:** "Why don't you ask him yourself?" | ⬜ |
 | **The army falls.** Luchnos stands against it, and the king's presence breaks through. The son-king alone survives: "There was only one of us." | ⬜ |
 | **The lamp is lifted.** The first others walk through the gate. The rebellion, as community, is only beginning. | ⬜ |
@@ -100,11 +100,12 @@ Told through legend, memory or conversation, not as live chapters.
 - The elite engagement lasts about **two years**, Celestine's whole imprisonment.
 - The Patrons' seed carries **unnaturally fast**. Odile's first child is **born while Tobias is still in the asylum**, and she parades the pregnancy before him **only once**, in spring (decided 05/12/2026).
 - The street meeting comes **months** after the ditch.
-- The son-king reaches manhood in **a year or two**.
+- The son-king **takes the throne within a year of his birth**: taken for training at six months, back as a man at one. His age isn't obvious to look at (decided 05/12/2026).
 
 ## Timing still open
 
 - Where the market chapter and Grégoria's studio sit against The Potion (which opens with Tobias already at Gautier's).
 - How The Potion's market news ("the Comte de Servais had a son", a spring after Tobias's release) fits the short pregnancy.
+- The son-king's year against the two-year engagement: by the new timing he is crowned before the rescue, not after. Also The Gate's "not yet two years old" boy.
 - Celestine's two years need their own stages (the fog, the turn, small rebellions, the test).
 - The king's council: early, late, or both.

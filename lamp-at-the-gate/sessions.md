@@ -10,9 +10,11 @@
 - Just as the Nephilim grow unnaturally quickly, the pregnancy is unnaturally short.
 - The first Patron's seed is born while Tobias is still in the asylum.
 - Odile parades her pregnancy to help break Tobias, but only once, because it's so short.
+- The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
 **Open**
 - The Potion has Tobias hearing of the son's birth in the market a spring after his release; that needs reworking to fit.
+- The son-king's one year now clashes with the two-year engagement: he'd be crowned before the rescue. The Gate's "not yet two years old" boy needs changing.
 - *(Claude)* A pregnancy that short could itself tell Tobias the child isn't his, once the fog lifts. A possible later realisation for him, or a crack in Odile's lie.
 
 ---
