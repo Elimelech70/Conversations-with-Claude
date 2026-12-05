@@ -170,7 +170,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 ### Still to place
 
-- The king's council and the lord's death ("You will meet him face to face").
+- ~~The king's council and the lord's death~~ Not in Act I (decided 05/12/2026): the seed-king isn't around yet. The council scene belongs to the son-king at the end of the book.
 - Lucien's visitation, the offer of Odile, their first union, and his miracles.
 - Tobias's childhood, the traveller and his captivity (memories or conversation).
 - The fall of the first king (legend told in conversation).
@@ -199,7 +199,7 @@ The big-picture world (the Patron hierarchy, the abyss, the king's return) is th
 - How does the king of Noga relate to "the One"?
 - Can any of the Patrons' children turn? (Left open on purpose.)
 - **Timeline (decided):** **the son-king takes the throne within a year of his birth** (decided 05/12/2026; replaces "a year or two"). At six months, still in child form, his Patron father takes him away for training. At the year mark he returns in the form of a grown man and takes the throne. The age of the Patrons' children is not obvious to look at. **The Patrons' seed carries unnaturally fast:** as the Nephilim grow quickly, so the pregnancy is short. Odile's first child is born while Tobias is still in the asylum (decided 05/12/2026; replaces "Tobias is released just before the child is born"). Because the pregnancy is so short, Odile parades it before Tobias only once, in spring. Because Odile can only parade herself once, **the alienist takes over the work**: he makes sure he keeps reminding Tobias of his shame (decided 05/12/2026). The reminders are accusations, and they are the alienist's case for the potion: *"You betrayed your love to Celestine. You said she was the one, yet you so easily gave yourself to another, and now she is pregnant."* The child is the living proof of Tobias's lack of virtue, and that is why, the alienist says, he needs the potion. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.
-- Does the son-king's council scene ("Why don't you ask him yourself?") replace the earlier king's council and the lord's death, or do both happen?
+- ~~Does the son-king's council scene replace the earlier king's council?~~ Settled 05/12/2026: no king's council in Act I; the council scene is the son-king's.
 - How does the flight, with Shuvael rescued on the way, sit around the army's attack?
 - How does Celestine get out for the street meeting while locked in and fogged? *(Drafted in The Potion: she waits in her mother's carriage outside the dressmaker's, with a maid, and gives rolls to beggars. Not yet decided.)*
 - When is Odile's first child born relative to the street meeting? *(Settled 05/12: before Tobias leaves the asylum, so before the street meeting.)*

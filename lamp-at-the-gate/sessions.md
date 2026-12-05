@@ -17,6 +17,7 @@
 - Celestine's Act I introduction: she shares her belief in the king's return with a friend; her mother overhears, calls her away and derides her, almost word for word the Patrons' mockery ("The king said he would return thousands of years ago. Where is he, you silly girl? Have we not shown you strength? Look at how the commoners fear us and run to serve us. They are nothing, and yet you talk like them."). Rage descends and she strikes her.
 - The hungry girl and the carriage rebuke stay in Odile's story only.
 - Open: chapter 02 says her mother struck her for "the first time" after the asylum visits; needs changing.
+- No king's council in Act I: the seed-king isn't around yet. The council scene belongs to the son-king, later.
 - The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
 **Open**
