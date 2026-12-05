@@ -21,6 +21,11 @@
 - Perhaps: the son-king's coronation and council close Act II.
 - The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
+**Pictures (Google Drive, Book › Mystery of Light › Picture)**
+- Chosen for The Lady in Grey: Odile pregnant in silk walking the east ward, the alienist watching, inmates staring (oil-painting style). File: https://drive.google.com/file/d/170IKu1KmXe1DfgOHPW_F3Q-I7Td0ODrO/view
+- Chosen for the seeding: Odile, barefoot in a white shift, walking away from us into the dark towards a towering veiled figure. Nothing shown, everything understood. File: https://drive.google.com/file/d/1daB9igcd_5zsuUi_KDVhxk2sRnFbqTld/view
+- The earlier altar image ("Odile seeded") was set aside: it displayed the act and made the dark alluring, against the book's rule.
+
 **Open**
 - The Potion has Tobias hearing of the son's birth in the market a spring after his release; that needs reworking to fit.
 - The son-king's one year now clashes with the two-year engagement: he'd be crowned before the rescue. The Gate's "not yet two years old" boy needs changing.
