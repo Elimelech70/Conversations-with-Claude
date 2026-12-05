@@ -14,6 +14,7 @@
 - Tobias is in the asylum because he wouldn't do what the alienist told him. The alienist was like the father he never had, who gave a lowly orphan a place he certainly didn't deserve. Such lack of regard and appreciation deserves nothing less.
 - Agreed: Gautier as the mirror of the alienist. A real father who lost his son to the alienist, giving Tobias freely what the alienist sold.
 - Act I has to introduce Tobias in the asylum, in a conversation with the alienist that shows why he "deserves" to be there.
+- Celestine will be introduced in Act I too: she gives to a hungry girl in the street and is rebuked in the carriage. (The written carriage scene is Odile's, at nine; to confirm.)
 - The son-king takes the throne within a year. At six months, in child form, his Patron takes him for training; at the year mark he returns in adult form and takes the throne. The Patrons' children's age is not obvious.
 
 **Open**
