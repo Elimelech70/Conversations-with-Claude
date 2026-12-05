@@ -191,11 +191,12 @@ The big-picture world (the Patron hierarchy, the abyss, the king's return) is th
   - Celestine's first letter (*I am free*) now arrives through Grégoria before any meeting. The plot has the street meeting first, then the letters through Marie, which Odile intercepts. How do the two routes fit together?
 - How does the king of Noga relate to "the One"?
 - Can any of the Patrons' children turn? (Left open on purpose.)
-- **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. Tobias is released from the asylum just before Odile's first child is born. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.
+- **Timeline (decided):** the Patron's son grows supernaturally fast, reaching manhood in a year or two. **The Patrons' seed carries unnaturally fast:** as the Nephilim grow quickly, so the pregnancy is short. Odile's first child is born while Tobias is still in the asylum (decided 05/12/2026; replaces "Tobias is released just before the child is born"). Because the pregnancy is so short, Odile parades it before Tobias only once, in spring. The elite engagement lasts about two years. Luchnos leads Tobias and Celestine to Shuvael's altar as they flee. Still to shape: Celestine's two years in her prison need their own stages (the fog, the turn, small rebellions in the house, the test), so she isn't merely waiting.
 - Does the son-king's council scene ("Why don't you ask him yourself?") replace the earlier king's council and the lord's death, or do both happen?
 - How does the flight, with Shuvael rescued on the way, sit around the army's attack?
 - How does Celestine get out for the street meeting while locked in and fogged? *(Drafted in The Potion: she waits in her mother's carriage outside the dressmaker's, with a maid, and gives rolls to beggars. Not yet decided.)*
-- When is Odile's first child born relative to the street meeting?
+- When is Odile's first child born relative to the street meeting? *(Settled 05/12: before Tobias leaves the asylum, so before the street meeting.)*
+  - **To fix in The Potion:** Tobias hears in the market, a spring after his release, that the Comte de Servais has a son. With the short pregnancy, the son is already born before Tobias leaves the asylum. Does Tobias hear the news while still inside, or hear later that the child is already growing unnaturally fast?
 - Names: Lucien's Patron watcher (suggested: Morvane or Vashkar), Odile's Patron master, the son-king, and what commoners call the Patrons.
 - Does the wise traveller return?
 - What does Tobias pay when Lucien strikes him? (Later books.)

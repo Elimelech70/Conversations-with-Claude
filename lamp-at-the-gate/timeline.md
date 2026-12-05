@@ -98,13 +98,13 @@ Told through legend, memory or conversation, not as live chapters.
 ## Timing that is decided
 
 - The elite engagement lasts about **two years**, Celestine's whole imprisonment.
-- Tobias is released from the asylum **just before Odile's first child is born**.
+- The Patrons' seed carries **unnaturally fast**. Odile's first child is **born while Tobias is still in the asylum**, and she parades the pregnancy before him **only once**, in spring (decided 05/12/2026).
 - The street meeting comes **months** after the ditch.
 - The son-king reaches manhood in **a year or two**.
 
 ## Timing still open
 
 - Where the market chapter and Grégoria's studio sit against The Potion (which opens with Tobias already at Gautier's).
-- When Odile's first child is born relative to the street meeting.
+- How The Potion's market news ("the Comte de Servais had a son", a spring after Tobias's release) fits the short pregnancy.
 - Celestine's two years need their own stages (the fog, the turn, small rebellions, the test).
 - The king's council: early, late, or both.

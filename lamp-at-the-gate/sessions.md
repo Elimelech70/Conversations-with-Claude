@@ -4,6 +4,19 @@
 
 ---
 
+## 05/12/2026 (Saturday morning, reading the plot)
+
+**What Craig decided**
+- Just as the Nephilim grow unnaturally quickly, the pregnancy is unnaturally short.
+- The first Patron's seed is born while Tobias is still in the asylum.
+- Odile parades her pregnancy to help break Tobias, but only once, because it's so short.
+
+**Open**
+- The Potion has Tobias hearing of the son's birth in the market a spring after his release; that needs reworking to fit.
+- *(Claude)* A pregnancy that short could itself tell Tobias the child isn't his, once the fog lifts. A possible later realisation for him, or a crack in Odile's lie.
+
+---
+
 ## 04/12/2026 (Friday evening, by voice on Craig's drive home)
 
 **What we wrote**
