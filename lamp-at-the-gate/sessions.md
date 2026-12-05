@@ -16,7 +16,7 @@
 **Open**
 - The Potion has Tobias hearing of the son's birth in the market a spring after his release; that needs reworking to fit.
 - The son-king's one year now clashes with the two-year engagement: he'd be crowned before the rescue. The Gate's "not yet two years old" boy needs changing.
-- *(Claude)* Ways the alienist could keep the shame alive: news of the birth brought to Tobias's bed; the child's name dropped on his rounds; the ward's laughter kept going. Still to choose.
+- The alienist's reminders: "You betrayed your love to Celestine. You said she was the one, yet you so easily gave yourself to another, and now she is pregnant." A reminder of his lack of virtue, and why he needs the potion.
 - *(Claude)* A pregnancy that short could itself tell Tobias the child isn't his, once the fog lifts. A possible later realisation for him, or a crack in Odile's lie.
 
 ---
