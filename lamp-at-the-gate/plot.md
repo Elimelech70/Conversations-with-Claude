@@ -158,6 +158,14 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 ### Tobias's growth
 
+- **Tobias's backstory (decided 06/12/2026).** His past is introduced through his time in the asylum. As an orphan boy he said and saw things only seers can. The alienist recognised what he was and took him, not out of pity, but to own, control and corrupt the gift. *(Claude, Craig agreed)* It comes in **fragments, not a flashback chapter**: small glimpses that surface when something in the present triggers them, such as the evening the asylum terrors return after Perrin. The reader watches Tobias use the gift first and learns why he sees so clearly only afterwards, and keeps wondering what the alienist really wanted from him.
+  - **The slave girl's pattern (Acts 16:16–19).** She had "a spirit of divination", πνεῦμα πύθωνα (*pneuma pythōna*, PNYOO-mah PEE-thoh-nah), a python spirit; what she said was true, a real gift hijacked, and her masters raged when "the hope of their gain was gone". Tobias is a seer targeted for his gift, then freed to become what he was called to be. The alienist plays the masters' part. Craig is writing this partly from his own experience.
+  - **Why seers.** The Patrons purposely corrupt seers and children, who make the better channels, so they can see what is happening.
+- **Authority depends on faithfulness (06/12/2026).** Authority comes from becoming like the king. He gives times when Tobias can use it, but it rests on faithfulness: Moses struck the rock, the water still came, and it cost him the land (Numbers 20:12). Power can still flow while the man himself is slipping, so his faithfulness has to matter more than the results.
+- **Abiding (06/12/2026).** Tobias's power over the minions comes from quiet hours of abiding, not technique. For Jesus the mountain was staying in step with the Father (John 5:19); for Tobias, and us, it is the renewing of the mind (Romans 12:2). See **The mountain** below.
+- **The flood (06/12/2026, "the whole point").** When the Patrons' wrath is kindled, the rivers and streams and the power they push are used as a weapon (Psalm 124:3–5; Revelation 12:15). But the flood never gets the last word: the earth swallows it (Revelation 12:16), and "our help is in Yahweh's name, who made heaven and earth" (Psalm 124:8).
+- **Conduits (06/12/2026).** The minions reach the physical realm through people, as willing channels (Judas, Luke 22:3; Odile, Lucien) or unwilling ones (Peter, Matthew 16:23). Most people aren't villains: they live under the pressure of the collective, and as they chase mammon and sin they lose the ability to discern. One technique: a minion's person comes up, talks, establishes a connection, then pumps pressure through it. *(Claude)* Testing the spirits (1 John 4:1) cuts both ways: it guards Tobias, and keeps him from treating everyone who speaks to him as the enemy.
+
 - **The soul tie.** The longest night left a cord between Tobias and Odile (1 Corinthians 6:16). At first she uses it: she feels when he is weakest, reaches into his dreams and his shame, senses where he is, and drains him.
 - **The hidden pull.** He confessed the act in his first letter and was forgiven, but he hides that the tie still pulls. The secret strains his bond with Celestine and with Luchnos.
 - **Bearing all.** He confesses the pull to Luchnos and to Celestine (James 5:16), and the struggle eases. Celestine must choose to stand with him through it: faithfulness, not just forgiveness.
@@ -172,7 +180,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 - ~~The king's council and the lord's death~~ Not in Act I (decided 05/12/2026): the seed-king isn't around yet. The council scene belongs to the son-king, perhaps at the close of Act II, after his coronation at one year old (Craig, 05/12/2026, tentative). That also settles the clash between his one year and the two-year engagement.
 - Lucien's visitation, the offer of Odile, their first union, and his miracles.
-- Tobias's childhood, the traveller and his captivity (memories or conversation).
+- ~~Tobias's childhood, the traveller and his captivity (memories or conversation).~~ Approach decided 06/12/2026, see **Tobias's backstory** under Tobias's growth. The traveller's place in the fragments is still open.
 - The fall of the first king (legend told in conversation).
 
 ### Later (from the original plot; items marked as background are for later books)

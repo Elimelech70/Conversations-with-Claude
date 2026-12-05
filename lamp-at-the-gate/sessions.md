@@ -4,6 +4,26 @@
 
 ---
 
+## 06/12/2026 (Sunday morning, by voice)
+
+**What Craig decided**
+- Tobias's backstory comes through his asylum time: as an orphan he saw and said things only seers can; the alienist recognised it and took him to control and corrupt the gift.
+- Agreed with Claude: reveal it in fragments triggered by the present (e.g. the terrors returning), not a full flashback chapter.
+- Tobias's arc draws on the Acts 16 slave girl: a seer hijacked for the gift, then freed. Partly from Craig's own experience.
+- Authority comes from becoming like the king, and depends on faithfulness (Moses and the rock).
+- The Patrons' wrath as a flood (Psalm 124, Revelation 12:15–16) is "the whole point" of the story.
+- Minions work through people, willingly or unwillingly; the collective's pressure and chasing mammon dull discernment.
+- The child's healing scene comes from Craig's own discernment of a spirit behind illness. Discernment, not a blanket rule: scripture lists the possessed and the sick separately (Matthew 4:24), and shows both together in the epileptic boy (Matthew 17:15–18; Mark 9:25).
+
+**Added to the repo**
+- plot.md, under Tobias's growth: backstory, authority and faithfulness, abiding, the flood, conduits.
+
+**Open**
+- Where the wise traveller fits in the fragments.
+- Which present-day moments trigger which fragments.
+
+---
+
 ## 05/12/2026 (Saturday morning, reading the plot)
 
 **What Craig decided**
