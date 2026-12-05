@@ -96,6 +96,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 1. **The Patrons' council.** They mock the delayed king, choose Lucien and send a watcher to him.
 2. **Lucien's battle.** A shadowy figure saves him.
 3. **The hospital.** His first conversations with his Patron, and friends who doubt him.
+- **Tobias in the asylum (added 05/12/2026; must be in Act I).** We meet Tobias in the asylum in conversation with the alienist, and the conversation shows why, in the alienist's telling, he deserves to be there: he wouldn't do what he was told, after the alienist gave a lowly orphan a place he never deserved. Such lack of regard and appreciation deserves nothing less. *(Placement within Act I still open.)*
 4. **Celestine, lost in the city.** She reads the old books about what the city once was, and sees what it has become: the poor who were never there before, the canes and swords, the fear. It troubles her deeply. She talks of the king's return and is mocked for it; people take her charity because it benefits them, but laugh at the king she gives it for. Her father is one of the lords, cruel and greedy for power, and as the darkness deepens in the home her parents grow stricter and crueller. Only their rank keeps her out of the asylum: she is an embarrassment and a danger to their reputation. Her spirit doesn't weaken. She finds the asylum a sanctuary, because the people there are real. She is worn down. Armand de Corvel, Lucien's friend, woos her, with Odile's help.
 
 ### The turn
