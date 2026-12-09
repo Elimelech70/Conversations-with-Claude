@@ -41,13 +41,13 @@ Told through legend, memory or conversation, not as live chapters.
 | 7 | **Odile is taken by her Patron** and given her mission: seduce Tobias. | (inside 03 / 06) | ✅ partly |
 | 8 | **The Lady in Grey.** Odile seduces Tobias on the longest night, returns pregnant in spring. In shame, he takes the potion. | 03 The Lady in Grey | ✅ |
 | 9 | **The ditch.** Luchnos: "You're forgiven." Tobias follows the ember. | 04 Where the Light Finds Him | ✅ |
-| 9a | **The wagon spill** on the way into the city. | — | ⬜ |
-| 9b | **Perrin in la place du marché.** Peace carries authority. | — | ⬜ |
-| 9c | **The fire, the terrors, the lamp at the gate.** Grégoria hands Tobias the oil. | 04a The Fire in La Place | ✏️ |
-| 9d | **Grégoria's studio, the first hearth.** Tobias tells them about Celestine; Grégoria knows the room for the letters. | — | ⬜ |
+| 9a | **The wagon spill** on the way into the city. | 04a Bread on the Cobbles | ✏️ |
+| 9b | **Perrin in la place du marché.** Peace carries authority. | 04a Bread on the Cobbles | ✏️ |
+| 9c | **The fire, the terrors, the lamp at the gate.** Grégoria hands Tobias the oil. | 04b The Fire in La Place | ✏️ |
+| 9d | **Grégoria's studio, the first hearth.** Tobias tells them about Celestine; Grégoria knows the room for the letters. | 04c The Room Above the Bakehouse | ✏️ |
 | 9e | **Provision:** the shopkeeper's repairs, paid work, jobs for the community, help for Grégoria. | — | ⬜ |
 | 9f | **The derelict studio next door** rented and slowly rebuilt. | — | ⬜ |
-| 9g | **The first letter to Celestine** in the bread basket: *I am free.* The chapel meeting with Grégoria. | 04b Keep It Lit | ✏️ |
+| 9g | **The first letter to Celestine** in the bread basket: *I am free.* The chapel meeting with Grégoria. | 04d Keep It Lit | ✏️ |
 | 9h | **The sick child healed.** Renown spreads; the alchemist summons Lucien. **(order open)** | — | ⬜ |
 | 10 | **Celestine fogged.** The alienist's potion for her too. | 05 The Potion | ✅ |
 | 11 | **The courtship.** Armand de Corvel, a two-year engagement. | — | ⬜ |

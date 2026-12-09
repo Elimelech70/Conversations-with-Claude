@@ -57,7 +57,7 @@
 ## 04/12/2026 (Friday evening, by voice on Craig's drive home)
 
 **What we wrote**
-- Claude drafted three scenes, now [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md): the fire by the wagon man's stall with Perrin, the terrors on the walk home, and the old woman keeping the lamp at the city gate.
+- Claude drafted three scenes, now [The Fire in La Place](./chapters/04b-the-fire-in-la-place.md): the fire by the wagon man's stall with Perrin, the terrors on the walk home, and the old woman keeping the lamp at the city gate.
 
 **What Craig decided**
 - The old woman at the gate becomes an ongoing character. She has seen the comings and goings and hopes for someone to keep the light, so the darkness is pushed back.
@@ -85,5 +85,18 @@
 - Craig: God provides, not handouts. A shopkeeper's repairs lead to paid work, jobs for the community, help for Grégoria, and in time the derelict studio next door, rebuilt.
 - Craig: as they learn to discern spirits, Tobias commands a Patron's minion out of a sick child, who is made whole. Renown reaches Lucien; the alchemist summons him and commands something be done. Lucien is eager, because the alchemist is a key player among the lords. Placement still to consider.
 - Craig: Celestine works out that the first letter came through the bread; the next letter tells her where to pick them up, and Grégoria meets her there.
-- Claude drafted [Keep It Lit](./chapters/04b-keep-it-lit.md): *I am free* in the bread basket, and the chapel of Saint-Clair. Craig: "Oh, that is so beautiful."
+- Claude drafted [Keep It Lit](./chapters/04d-keep-it-lit.md): *I am free* in the bread basket, and the chapel of Saint-Clair. Craig: "Oh, that is so beautiful."
 - Open: is the alchemist the alienist? How does the Grégoria letter route fit with Marie and Odile's interception?
+
+## 09/12/2026 (evening, by voice)
+
+- Craig asked for a favourite chapter; Claude read *The Fire in La Place*. Craig liked the French feel and the characters.
+- Claude drafted [Bread on the Cobbles](./chapters/04a-bread-on-the-cobbles.md): the wagon spill, the horse settling under Tobias's hand (Claude's addition), and peace to Perrin in la place du marché.
+- Craig gave the next scene: after the watch, Grégoria invites Tobias to her place; "What's wrong, Tobias?"; the lady "like the sunrise on a cold, bitter morning", three visits; "I know her. And I know a way you can send her a letter." Claude drafted it as [The Room Above the Bakehouse](./chapters/04c-the-room-above-the-bakehouse.md).
+
+**What Craig decided**
+- Keep both Claude details: Grégoria bakes for the Marchand house, and her room is above a bakehouse. "This is only the first draft anyway."
+- Save both as first drafts. Chapter files renumbered: 04a Bread on the Cobbles, 04b The Fire in La Place, 04c The Room Above the Bakehouse, 04d Keep It Lit.
+
+**Open**
+- Bastien was hanged (chapter 02). The bakehouse scene now has Grégoria say "God rest him"; *Keep It Lit* still says "He owed me a kindness", which may need a touch in the read-through.

@@ -21,8 +21,10 @@ Craig's and Claude's story, co-written together. This folder is the master copy 
 | 02 | [The House on the Rue des Sœurs, with The Three Visits](./chapters/02-rue-des-soeurs-tobias.md) | Tobias | Revised 03/12: Bastien hanged; Celestine locks her own door |
 | 03 | [The Lady in Grey](./chapters/03-the-lady-in-grey.md) | Tobias, Odile | Revised 03/12: seeding in the biblical register |
 | 04 | [Where the Light Finds Him](./chapters/04-where-the-light-finds-him.md) | Tobias | Complies |
-| 04a | [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md) | Tobias | Claude's draft 04/12 for Craig to rework; Grégoria at the gate |
-| 04b | [Keep It Lit](./chapters/04b-keep-it-lit.md) | Celestine | Claude's draft 04/12: the first letter; Grégoria at the chapel |
+| 04a | [Bread on the Cobbles](./chapters/04a-bread-on-the-cobbles.md) | Tobias | First draft 09/12: the wagon spill; peace to Perrin |
+| 04b | [The Fire in La Place](./chapters/04b-the-fire-in-la-place.md) | Tobias | Claude's draft 04/12 for Craig to rework; Grégoria at the gate |
+| 04c | [The Room Above the Bakehouse](./chapters/04c-the-room-above-the-bakehouse.md) | Tobias | First draft 09/12: Grégoria's room; "I know her"; the first letter |
+| 04d | [Keep It Lit](./chapters/04d-keep-it-lit.md) | Celestine | Claude's draft 04/12: the first letter; Grégoria at the chapel |
 | 05 | [The Potion](./chapters/05-the-potion.md) | Celestine, Tobias | Rewritten 03/12: Celestine fogged; the street meeting; the first letter |
 | 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Revised 03/12: visit while Celestine is captive; Marie; the forgeries |
 | 07 | [The Last Letter](./chapters/07-the-last-letter.md) | Tobias | Revised 03/12 to the plot |

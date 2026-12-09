@@ -119,14 +119,15 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 
 ### The market and the first hearth (added 04/12/2026)
 
-*Sits between the ditch and the street meeting. Drafted: [The Fire in La Place](./chapters/04a-the-fire-in-la-place.md).*
+*Sits between the ditch and the street meeting. Drafted: [The Fire in La Place](./chapters/04b-the-fire-in-la-place.md).*
 
-- **The wagon.** On the way into the city a horse jumps and a wagon spills its food. Tobias helps and settles the wagon man, who gives him fruit and food, since he has nothing. *(Not yet written.)*
-- **Perrin.** In la place du marché, amid contention and aggression, Tobias sees a hungry, stumbling, weighed-down man. Luchnos tells him not just to greet him with peace but to speak and feel it. Peace carries authority: the darkness lifts off Perrin, the glow returns to his eyes and he stands taller. Tobias shares the wagon man's food with him: shared, not given. His peace also pushes out the Patron's minion, though he doesn't notice. *(Not yet written.)*
+- **The wagon.** On the way into the city a horse jumps and a wagon spills its food. Tobias helps and settles the wagon man, who gives him fruit and food, since he has nothing. *(Drafted 09/12: [Bread on the Cobbles](./chapters/04a-bread-on-the-cobbles.md).)*
+- **Perrin.** In la place du marché, amid contention and aggression, Tobias sees a hungry, stumbling, weighed-down man. Luchnos tells him not just to greet him with peace but to speak and feel it. Peace carries authority: the darkness lifts off Perrin, the glow returns to his eyes and he stands taller. Tobias shares the wagon man's food with him: shared, not given. His peace also pushes out the Patron's minion, though he doesn't notice. *(Drafted 09/12: [Bread on the Cobbles](./chapters/04a-bread-on-the-cobbles.md).)*
 - **The fire (drafted).** Tobias and Perrin help the wagon man set up his stall, sit by the fire, and the three begin to talk about the shadows. That is how the community begins.
 - **The terrors return (drafted).** That night the asylum's terrors come back, sensing the disruption. Tobias speaks peace and drives them to the edges.
 - **The lamp at the gate (drafted).** Grégoria tends the lamp. "That's how it always starts, child. Never with a sword. With bread, and someone sitting down beside someone else." She hands Tobias the oil jar: tomorrow he keeps the light.
 - **Grégoria's studio.** She has a place of her own, like a studio, big enough for the four of them. It is the first hearth, where the community really begins: a door, a table, a lamp in the window. *(Claude)* An opening image: Grégoria setting out four cups when she has only ever needed one.
+- **The room above the bakehouse (drafted 09/12: [The Room Above the Bakehouse](./chapters/04c-the-room-above-the-bakehouse.md)).** After the watch, Grégoria invites Tobias to her place. She sees something missing in him. He tells her of the lady who met him in a dark place, "like the sunrise on a cold, bitter morning", who visited three times. "I know her. And I know a way you can send her a letter." Kept: Grégoria bakes for the Marchand house; her room is above a bakehouse.
 - **The way to Celestine.** Tobias tells the men about the well-dressed lady who fed him and visited him in the asylum until she was prevented, and how he longs to see her again. Grégoria knows her: she has encouraged Celestine through her hard life, and she knew the guard who got Celestine into the asylum. She knows the room through which Tobias can get letters delivered to her.
 - **The pattern.** Grégoria has been led by Luchnos to make this way possible, because Tobias and Celestine's love is the perfect representation of the bride and the groom. From that deep love comes the pattern for the community. *(Claude)* She is like the friend of the bridegroom: *"He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice: this my joy therefore is fulfilled."* (John 3:29, KJV)
 
@@ -140,7 +141,7 @@ Tobias is a child of Noga, the light. He was held captive as a boy by the alieni
 - **Renown.** Word starts to spread in earnest, and it reaches Lucien. The alchemist brings Lucien into his offices and commands something to be done. Lucien is eager to do it, because the alchemist is one of the key players among the lords contending for power.
 - **Placement is open:** Craig is considering where this sits in the timeline. *(Claude)* The child's healing might come after the studio is rebuilt, so the community has something real to lose when Lucien moves.
 
-### Celestine and the letters through Grégoria (added 04/12/2026; drafted: [Keep It Lit](./chapters/04b-keep-it-lit.md))
+### Celestine and the letters through Grégoria (added 04/12/2026; drafted: [Keep It Lit](./chapters/04d-keep-it-lit.md))
 
 - The first letter reaches Celestine slipped between the loaves in Grégoria's basket: *I am free.*
 - Celestine wonders how the letter got to her. The next letter tells her where she can start picking them up, and Grégoria meets her there. *(Claude's draft: the chapel of Saint-Clair, Thursdays at the bell for vespers.)*

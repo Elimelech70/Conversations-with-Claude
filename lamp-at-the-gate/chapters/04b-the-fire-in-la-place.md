@@ -2,7 +2,7 @@
 
 *Tobias*
 
-> **Draft, 04/12/2026.** Written by Claude on Craig's drive home, for Craig to rework. It sits after *Where the Light Finds Him* and before *The Potion*. The beats that come before it still need writing: the wagon spill on the way into the city, and Tobias bringing peace to Perrin in la place du marché. See plot.md, "The market and the first hearth".
+> **Draft, 04/12/2026.** Written by Claude on Craig's drive home, for Craig to rework. It sits after *Where the Light Finds Him* and before *The Potion*. The beats before it (the wagon spill and Perrin) are now drafted in *Bread on the Cobbles* (09/12). See plot.md, "The market and the first hearth".
 
 ---
 
