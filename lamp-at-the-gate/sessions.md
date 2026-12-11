@@ -100,3 +100,14 @@
 
 **Open**
 - Bastien was hanged (chapter 02). The bakehouse scene now has Grégoria say "God rest him"; *Keep It Lit* still says "He owed me a kindness", which may need a touch in the read-through.
+
+## 11/12/2026 (evening, by voice)
+
+**What we wrote**
+- Claude drafted [Honest Wages](./chapters/04c2-honest-wages.md) (timeline 9e, provision): the chandler on the Rue des Cordiers, his shutters smashed the night the terrors came; Tobias, Perrin and the wagon man repair the shop; "A man pays for honest work. Don't you rob me of that." The cooper cousin offers more work. Perrin finally eats his apple. Two coins go to Grégoria for lamp oil; she sets out four cups.
+
+**What Craig decided**
+- Save it as a first draft.
+
+**Claude's choices (Craig to keep or drop)**
+- The shutters smashed the same night as the terrors; the shopkeeper as a chandler, echoing the lamp; Perrin eating the apple; the first coins buying oil for the lamp.

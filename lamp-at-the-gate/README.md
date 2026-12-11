@@ -24,6 +24,7 @@ Craig's and Claude's story, co-written together. This folder is the master copy 
 | 04a | [Bread on the Cobbles](./chapters/04a-bread-on-the-cobbles.md) | Tobias | First draft 09/12: the wagon spill; peace to Perrin |
 | 04b | [The Fire in La Place](./chapters/04b-the-fire-in-la-place.md) | Tobias | Claude's draft 04/12 for Craig to rework; Grégoria at the gate |
 | 04c | [The Room Above the Bakehouse](./chapters/04c-the-room-above-the-bakehouse.md) | Tobias | First draft 09/12: Grégoria's room; "I know her"; the first letter |
+| 04c2 | [Honest Wages](./chapters/04c2-honest-wages.md) | Tobias | Claude's first draft 11/12: the chandler's shutters; honest wages; oil for the lamp |
 | 04d | [Keep It Lit](./chapters/04d-keep-it-lit.md) | Celestine | Claude's draft 04/12: the first letter; Grégoria at the chapel |
 | 05 | [The Potion](./chapters/05-the-potion.md) | Celestine, Tobias | Rewritten 03/12: Celestine fogged; the street meeting; the first letter |
 | 06 | [One of Many](./chapters/06-one-of-many.md) | Odile | Revised 03/12: visit while Celestine is captive; Marie; the forgeries |
